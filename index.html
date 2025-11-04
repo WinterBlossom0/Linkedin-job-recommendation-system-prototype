@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Recommendation System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .controls {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        select, input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+        
+        button:hover {
+            background: #5568d3;
+        }
+        
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+        
+        .member-info {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            display: none;
+        }
+        
+        .member-info.active {
+            display: block;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .info-item {
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+        
+        .info-label {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .info-value {
+            font-size: 14px;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        .recommendations {
+            display: none;
+        }
+        
+        .recommendations.active {
+            display: block;
+        }
+        
+        .job-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            position: relative;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .job-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .job-rank {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #667eea;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .sponsored-badge {
+            display: inline-block;
+            background: #ffd700;
+            color: #333;
+            padding: 4px 10px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+        
+        .job-title {
+            font-size: 22px;
+            color: #333;
+            margin-bottom: 10px;
+            padding-right: 60px;
+        }
+        
+        .job-company {
+            font-size: 16px;
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        
+        .job-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 15px;
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .job-detail {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .reasons {
+            background: #f0f4ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        
+        .reasons-title {
+            font-size: 13px;
+            color: #667eea;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        
+        .reason-item {
+            font-size: 13px;
+            color: #555;
+            margin-bottom: 5px;
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        .reason-item:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        
+        .skill-tag {
+            background: #e8eaf6;
+            color: #5568d3;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: white;
+            font-size: 18px;
+        }
+        
+        .error {
+            background: #ff5252;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Job Recommendation System</h1>
+            <p class="subtitle">LinkedIn-style personalized job matching with multi-stage ranking</p>
+        </header>
+        
+        <div class="stats" id="stats"></div>
+        
+        <div class="controls">
+            <div class="form-group">
+                <label for="memberSelect">Select Member Profile:</label>
+                <select id="memberSelect">
+                    <option value="">Loading members...</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="topN">Number of Recommendations:</label>
+                <input type="number" id="topN" value="10" min="1" max="20">
+            </div>
+            
+            <button id="getRecommendations" onclick="getRecommendations()">
+                Get Recommendations
+            </button>
+        </div>
+        
+        <div class="member-info" id="memberInfo"></div>
+        
+        <div class="recommendations" id="recommendations"></div>
+    </div>
+    
+    <script>
+        const API_BASE = 'http://localhost:5000/api';
+        
+        // Load initial data
+        async function init() {
+            try {
+                // Load stats
+                const statsRes = await fetch(`${API_BASE}/stats`);
+                const stats = await statsRes.json();
+                displayStats(stats);
+                
+                // Load members
+                const membersRes = await fetch(`${API_BASE}/members`);
+                const members = await membersRes.json();
+                populateMemberSelect(members);
+            } catch (error) {
+                console.error('Error loading data:', error);
+                showError('Failed to connect to API. Make sure the server is running on port 5000.');
+            }
+        }
+        
+        function displayStats(stats) {
+            const statsHtml = `
+                <div class="stat-card">
+                    <div class="stat-value">${stats.total_members}</div>
+                    <div class="stat-label">Members</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">${stats.total_jobs}</div>
+                    <div class="stat-label">Jobs</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">${stats.total_interactions}</div>
+                    <div class="stat-label">Interactions</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">${stats.active_jobs}</div>
+                    <div class="stat-label">Active Jobs</div>
+                </div>
+            `;
+            document.getElementById('stats').innerHTML = statsHtml;
+        }
+        
+        function populateMemberSelect(members) {
+            const select = document.getElementById('memberSelect');
+            select.innerHTML = '<option value="">-- Select a member --</option>';
+            
+            members.forEach(member => {
+                const option = document.createElement('option');
+                option.value = member.member_id;
+                option.textContent = `${member.member_id} - ${member.current_title} (${member.location})`;
+                select.appendChild(option);
+            });
+        }
+        
+        async function getRecommendations() {
+            const memberId = document.getElementById('memberSelect').value;
+            const topN = document.getElementById('topN').value;
+            
+            if (!memberId) {
+                alert('Please select a member');
+                return;
+            }
+            
+            const button = document.getElementById('getRecommendations');
+            button.disabled = true;
+            button.textContent = 'Loading...';
+            
+            try {
+                // Get member details
+                const memberRes = await fetch(`${API_BASE}/member/${memberId}`);
+                const member = await memberRes.json();
+                displayMemberInfo(member);
+                
+                // Get recommendations
+                const recRes = await fetch(`${API_BASE}/recommendations/${memberId}?top_n=${topN}`);
+                const data = await recRes.json();
+                displayRecommendations(data);
+            } catch (error) {
+                console.error('Error:', error);
+                showError('Failed to get recommendations');
+            } finally {
+                button.disabled = false;
+                button.textContent = 'Get Recommendations';
+            }
+        }
+        
+        function displayMemberInfo(member) {
+            const html = `
+                <h3>Member Profile: ${member.member_id}</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-label">Current Title</div>
+                        <div class="info-value">${member.current_title}</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Seniority</div>
+                        <div class="info-value">${member.seniority}</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Location</div>
+                        <div class="info-value">${member.location.city}, ${member.location.country}</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Experience</div>
+                        <div class="info-value">${member.experience_years} years</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Remote Preference</div>
+                        <div class="info-value">${member.remote_preference}</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Open to Work</div>
+                        <div class="info-value">${member.open_to_work ? 'Yes' : 'No'}</div>
+                    </div>
+                </div>
+                <div class="skills">
+                    ${member.skills.map(skill => `<span class="skill-tag">${skill}</span>`).join('')}
+                </div>
+            `;
+            
+            const infoDiv = document.getElementById('memberInfo');
+            infoDiv.innerHTML = html;
+            infoDiv.classList.add('active');
+        }
+        
+        function displayRecommendations(data) {
+            const recommendations = data.recommendations;
+            
+            if (recommendations.length === 0) {
+                document.getElementById('recommendations').innerHTML = '<p class="loading">No recommendations found</p>';
+                return;
+            }
+            
+            const html = recommendations.map(job => `
+                <div class="job-card">
+                    <div class="job-rank">${job.rank}</div>
+                    <div class="job-title">
+                        ${job.title}
+                        ${job.sponsored ? '<span class="sponsored-badge">SPONSORED</span>' : ''}
+                    </div>
+                    <div class="job-company">${job.company}</div>
+                    
+                    <div class="job-details">
+                        <div class="job-detail">📍 ${job.location}</div>
+                        <div class="job-detail">💼 ${job.seniority}</div>
+                        <div class="job-detail">⏰ ${job.employment_type}</div>
+                        <div class="job-detail">${job.remote ? '🏠 Remote' : '🏢 On-site'}</div>
+                        <div class="job-detail">💰 ${job.salary_range}</div>
+                        <div class="job-detail">📅 Posted ${job.posted_at}</div>
+                    </div>
+                    
+                    <div class="reasons">
+                        <div class="reasons-title">Why this job?</div>
+                        ${job.reasons.map(reason => `<div class="reason-item">${reason}</div>`).join('')}
+                    </div>
+                    
+                    <div class="skills">
+                        ${job.required_skills.map(skill => `<span class="skill-tag">${skill}</span>`).join('')}
+                    </div>
+                </div>
+            `).join('');
+            
+            const recDiv = document.getElementById('recommendations');
+            recDiv.innerHTML = html;
+            recDiv.classList.add('active');
+        }
+        
+        function showError(message) {
+            const errorDiv = document.createElement('div');
+            errorDiv.className = 'error';
+            errorDiv.textContent = message;
+            document.querySelector('.container').insertBefore(errorDiv, document.querySelector('.controls'));
+            
+            setTimeout(() => errorDiv.remove(), 5000);
+        }
+        
+        // Initialize on page load
+        init();
+    </script>
+</body>
+</html>

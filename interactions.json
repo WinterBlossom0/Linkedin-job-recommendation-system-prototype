@@ -1,0 +1,4002 @@
+[
+  {
+    "member_id": "M0005",
+    "job_id": "J0032",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0143",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0015",
+    "job_id": "J0129",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0054",
+    "job_id": "J0168",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0066",
+    "job_id": "J0075",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0073",
+    "job_id": "J0125",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0077",
+    "job_id": "J0137",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0084",
+    "job_id": "J0011",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0038",
+    "job_id": "J0055",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0075",
+    "job_id": "J0091",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0009",
+    "job_id": "J0140",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0051",
+    "job_id": "J0116",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0088",
+    "job_id": "J0036",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0081",
+    "job_id": "J0178",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0072",
+    "job_id": "J0168",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0053",
+    "job_id": "J0039",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0003",
+    "job_id": "J0154",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0068",
+    "job_id": "J0028",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0042",
+    "job_id": "J0163",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0018",
+    "job_id": "J0057",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0028",
+    "job_id": "J0096",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0067",
+    "job_id": "J0186",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0012",
+    "job_id": "J0135",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0070",
+    "job_id": "J0069",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0040",
+    "job_id": "J0192",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0061",
+    "job_id": "J0151",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0084",
+    "job_id": "J0032",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0185",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0086",
+    "job_id": "J0155",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0056",
+    "job_id": "J0090",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0035",
+    "job_id": "J0109",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0081",
+    "job_id": "J0022",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0162",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0042",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0070",
+    "job_id": "J0126",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0086",
+    "job_id": "J0130",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0063",
+    "job_id": "J0131",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0051",
+    "job_id": "J0003",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0091",
+    "job_id": "J0108",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0031",
+    "job_id": "J0189",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0077",
+    "job_id": "J0114",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0022",
+    "job_id": "J0019",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0108",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0086",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0037",
+    "job_id": "J0076",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0000",
+    "job_id": "J0188",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0039",
+    "job_id": "J0164",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0079",
+    "job_id": "J0124",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0042",
+    "job_id": "J0076",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0092",
+    "job_id": "J0047",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0125",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0052",
+    "job_id": "J0031",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0098",
+    "job_id": "J0168",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0047",
+    "job_id": "J0076",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0013",
+    "job_id": "J0112",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0017",
+    "job_id": "J0090",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0090",
+    "job_id": "J0050",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0017",
+    "job_id": "J0101",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0170",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0015",
+    "job_id": "J0107",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0041",
+    "job_id": "J0192",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0016",
+    "job_id": "J0028",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0019",
+    "job_id": "J0088",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0173",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0122",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0097",
+    "job_id": "J0109",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0031",
+    "job_id": "J0071",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0085",
+    "job_id": "J0109",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0089",
+    "job_id": "J0186",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0075",
+    "job_id": "J0161",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0016",
+    "job_id": "J0102",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0054",
+    "job_id": "J0004",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0048",
+    "job_id": "J0104",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0028",
+    "job_id": "J0086",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0082",
+    "job_id": "J0013",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0035",
+    "job_id": "J0089",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0046",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0027",
+    "job_id": "J0073",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0047",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0038",
+    "job_id": "J0028",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0042",
+    "job_id": "J0092",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0030",
+    "job_id": "J0166",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0027",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0150",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0090",
+    "job_id": "J0114",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0038",
+    "job_id": "J0185",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0032",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0097",
+    "job_id": "J0143",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0017",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0021",
+    "job_id": "J0153",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0144",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0094",
+    "job_id": "J0101",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0021",
+    "job_id": "J0112",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0051",
+    "job_id": "J0155",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0146",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0065",
+    "job_id": "J0116",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0038",
+    "job_id": "J0056",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0021",
+    "job_id": "J0057",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0163",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0164",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0000",
+    "job_id": "J0166",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0041",
+    "job_id": "J0021",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0092",
+    "job_id": "J0034",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0007",
+    "job_id": "J0160",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0093",
+    "job_id": "J0071",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0092",
+    "job_id": "J0190",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0080",
+    "job_id": "J0162",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0028",
+    "job_id": "J0083",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0019",
+    "job_id": "J0114",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0047",
+    "job_id": "J0037",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0023",
+    "job_id": "J0117",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0072",
+    "job_id": "J0125",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0002",
+    "job_id": "J0079",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0008",
+    "job_id": "J0036",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0082",
+    "job_id": "J0103",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0093",
+    "job_id": "J0192",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0048",
+    "job_id": "J0098",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0016",
+    "job_id": "J0063",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0080",
+    "job_id": "J0153",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0069",
+    "job_id": "J0188",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0025",
+    "job_id": "J0035",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0078",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0007",
+    "job_id": "J0139",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0002",
+    "job_id": "J0011",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0065",
+    "job_id": "J0106",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0029",
+    "job_id": "J0109",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0028",
+    "job_id": "J0175",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0062",
+    "job_id": "J0043",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0045",
+    "job_id": "J0019",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0010",
+    "job_id": "J0011",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0067",
+    "job_id": "J0085",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0019",
+    "job_id": "J0170",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0044",
+    "job_id": "J0026",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0033",
+    "job_id": "J0182",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0099",
+    "job_id": "J0167",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0057",
+    "job_id": "J0184",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0147",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0082",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0040",
+    "job_id": "J0126",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0077",
+    "job_id": "J0162",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0049",
+    "job_id": "J0107",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0068",
+    "job_id": "J0137",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0074",
+    "job_id": "J0183",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0089",
+    "job_id": "J0022",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0002",
+    "job_id": "J0092",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0007",
+    "job_id": "J0089",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0058",
+    "job_id": "J0036",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0031",
+    "job_id": "J0053",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0015",
+    "job_id": "J0178",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0089",
+    "job_id": "J0108",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0084",
+    "job_id": "J0148",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0003",
+    "job_id": "J0037",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0009",
+    "job_id": "J0003",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0097",
+    "job_id": "J0046",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0060",
+    "job_id": "J0105",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0036",
+    "job_id": "J0028",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0077",
+    "job_id": "J0192",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0050",
+    "job_id": "J0108",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0073",
+    "job_id": "J0128",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0069",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0095",
+    "job_id": "J0054",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0050",
+    "job_id": "J0047",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0088",
+    "job_id": "J0119",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0048",
+    "job_id": "J0042",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0024",
+    "job_id": "J0069",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0077",
+    "job_id": "J0199",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0036",
+    "job_id": "J0041",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0076",
+    "job_id": "J0002",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0081",
+    "job_id": "J0008",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0072",
+    "job_id": "J0123",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0039",
+    "job_id": "J0002",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0064",
+    "job_id": "J0049",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0016",
+    "job_id": "J0179",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0094",
+    "job_id": "J0128",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0075",
+    "job_id": "J0097",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0038",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0091",
+    "job_id": "J0059",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0098",
+    "job_id": "J0183",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0057",
+    "job_id": "J0033",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0182",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0026",
+    "job_id": "J0156",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0012",
+    "job_id": "J0003",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0063",
+    "job_id": "J0024",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0017",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0018",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0060",
+    "job_id": "J0065",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0015",
+    "job_id": "J0145",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0051",
+    "job_id": "J0104",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0056",
+    "job_id": "J0093",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0047",
+    "job_id": "J0021",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0033",
+    "job_id": "J0174",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0094",
+    "job_id": "J0062",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0019",
+    "job_id": "J0026",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0009",
+    "job_id": "J0057",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0044",
+    "job_id": "J0119",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0013",
+    "job_id": "J0021",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0098",
+    "job_id": "J0110",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0040",
+    "job_id": "J0087",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0071",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0060",
+    "job_id": "J0037",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0076",
+    "job_id": "J0198",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0060",
+    "job_id": "J0054",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0034",
+    "job_id": "J0064",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0008",
+    "job_id": "J0070",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0053",
+    "job_id": "J0134",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0023",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0021",
+    "job_id": "J0050",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0068",
+    "job_id": "J0176",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0045",
+    "job_id": "J0177",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0009",
+    "job_id": "J0185",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0041",
+    "job_id": "J0170",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0001",
+    "job_id": "J0038",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0040",
+    "job_id": "J0029",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0066",
+    "job_id": "J0184",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0081",
+    "job_id": "J0148",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0053",
+    "job_id": "J0178",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0027",
+    "job_id": "J0089",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0047",
+    "job_id": "J0093",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0089",
+    "job_id": "J0127",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0045",
+    "job_id": "J0090",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0045",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0070",
+    "job_id": "J0152",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0036",
+    "job_id": "J0168",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0089",
+    "job_id": "J0158",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0013",
+    "job_id": "J0022",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0013",
+    "job_id": "J0127",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0081",
+    "job_id": "J0113",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0053",
+    "job_id": "J0054",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0050",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0059",
+    "job_id": "J0105",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0000",
+    "job_id": "J0095",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0034",
+    "job_id": "J0168",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0000",
+    "job_id": "J0106",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0047",
+    "job_id": "J0132",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0042",
+    "job_id": "J0043",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0071",
+    "job_id": "J0100",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0147",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0093",
+    "job_id": "J0044",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0059",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0080",
+    "job_id": "J0147",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0070",
+    "job_id": "J0040",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0006",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0003",
+    "job_id": "J0158",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0003",
+    "job_id": "J0190",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0023",
+    "job_id": "J0061",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0068",
+    "job_id": "J0062",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0084",
+    "job_id": "J0013",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0081",
+    "job_id": "J0148",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0076",
+    "job_id": "J0031",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0023",
+    "job_id": "J0023",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0050",
+    "job_id": "J0025",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0009",
+    "job_id": "J0124",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0087",
+    "job_id": "J0107",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0046",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0015",
+    "job_id": "J0087",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0133",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0077",
+    "job_id": "J0007",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0027",
+    "job_id": "J0093",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0017",
+    "job_id": "J0056",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0034",
+    "job_id": "J0070",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0090",
+    "job_id": "J0141",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0131",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0022",
+    "job_id": "J0050",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0050",
+    "job_id": "J0026",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0021",
+    "job_id": "J0052",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0057",
+    "job_id": "J0108",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0079",
+    "job_id": "J0027",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0072",
+    "job_id": "J0090",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0021",
+    "job_id": "J0008",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0037",
+    "job_id": "J0154",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0050",
+    "job_id": "J0007",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0023",
+    "job_id": "J0091",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0047",
+    "job_id": "J0037",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0040",
+    "job_id": "J0176",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0059",
+    "job_id": "J0145",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0049",
+    "job_id": "J0072",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0013",
+    "job_id": "J0143",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0073",
+    "job_id": "J0165",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0040",
+    "job_id": "J0050",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0070",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0021",
+    "job_id": "J0153",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0073",
+    "job_id": "J0005",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0059",
+    "job_id": "J0072",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0068",
+    "job_id": "J0135",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0008",
+    "job_id": "J0120",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0035",
+    "job_id": "J0081",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0071",
+    "job_id": "J0198",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0050",
+    "job_id": "J0076",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0047",
+    "job_id": "J0158",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0001",
+    "job_id": "J0035",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0028",
+    "job_id": "J0043",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0068",
+    "job_id": "J0001",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0028",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0042",
+    "job_id": "J0176",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0089",
+    "job_id": "J0043",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0015",
+    "job_id": "J0032",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0081",
+    "job_id": "J0114",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0073",
+    "job_id": "J0122",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0098",
+    "job_id": "J0187",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0098",
+    "job_id": "J0075",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0084",
+    "job_id": "J0165",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0009",
+    "job_id": "J0126",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0059",
+    "job_id": "J0098",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0026",
+    "job_id": "J0151",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0097",
+    "job_id": "J0079",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0064",
+    "job_id": "J0027",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0049",
+    "job_id": "J0115",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0099",
+    "job_id": "J0102",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0021",
+    "job_id": "J0175",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0018",
+    "job_id": "J0118",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0030",
+    "job_id": "J0004",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0003",
+    "job_id": "J0121",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0033",
+    "job_id": "J0030",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0054",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0065",
+    "job_id": "J0085",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0012",
+    "job_id": "J0012",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0024",
+    "job_id": "J0075",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0067",
+    "job_id": "J0155",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0087",
+    "job_id": "J0012",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0013",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0030",
+    "job_id": "J0016",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0079",
+    "job_id": "J0179",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0012",
+    "job_id": "J0056",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0063",
+    "job_id": "J0052",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0081",
+    "job_id": "J0073",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0012",
+    "job_id": "J0047",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0094",
+    "job_id": "J0078",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0040",
+    "job_id": "J0174",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0058",
+    "job_id": "J0036",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0054",
+    "job_id": "J0085",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0021",
+    "job_id": "J0173",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0060",
+    "job_id": "J0149",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0011",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0029",
+    "job_id": "J0134",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0012",
+    "job_id": "J0077",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0062",
+    "job_id": "J0188",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0032",
+    "job_id": "J0093",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0090",
+    "job_id": "J0085",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0069",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0018",
+    "job_id": "J0105",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0045",
+    "job_id": "J0127",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0046",
+    "job_id": "J0052",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0081",
+    "job_id": "J0027",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0067",
+    "job_id": "J0044",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0050",
+    "job_id": "J0150",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0148",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0116",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0002",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0087",
+    "job_id": "J0038",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0038",
+    "job_id": "J0124",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0058",
+    "job_id": "J0010",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0125",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0084",
+    "job_id": "J0000",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0036",
+    "job_id": "J0128",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0182",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0149",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0004",
+    "job_id": "J0121",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0054",
+    "job_id": "J0102",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0076",
+    "job_id": "J0079",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0074",
+    "job_id": "J0035",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0017",
+    "job_id": "J0106",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0010",
+    "job_id": "J0076",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0048",
+    "job_id": "J0111",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0088",
+    "job_id": "J0080",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0059",
+    "job_id": "J0090",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0059",
+    "job_id": "J0007",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0193",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0074",
+    "job_id": "J0131",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0193",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0085",
+    "job_id": "J0001",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0021",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0042",
+    "job_id": "J0152",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0088",
+    "job_id": "J0084",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0089",
+    "job_id": "J0052",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0017",
+    "job_id": "J0057",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0038",
+    "job_id": "J0160",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0079",
+    "job_id": "J0176",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0019",
+    "job_id": "J0154",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0031",
+    "job_id": "J0052",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0050",
+    "job_id": "J0014",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0061",
+    "job_id": "J0047",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0078",
+    "job_id": "J0174",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0037",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0095",
+    "job_id": "J0168",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0060",
+    "job_id": "J0122",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0075",
+    "job_id": "J0126",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0049",
+    "job_id": "J0178",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0054",
+    "job_id": "J0037",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0072",
+    "job_id": "J0099",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0082",
+    "job_id": "J0166",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0090",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0035",
+    "job_id": "J0002",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0044",
+    "job_id": "J0180",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0022",
+    "job_id": "J0167",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0058",
+    "job_id": "J0183",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0097",
+    "job_id": "J0168",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0048",
+    "job_id": "J0120",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0016",
+    "job_id": "J0178",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0074",
+    "job_id": "J0158",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0003",
+    "job_id": "J0187",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0063",
+    "job_id": "J0173",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0013",
+    "job_id": "J0044",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0007",
+    "job_id": "J0156",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0056",
+    "job_id": "J0195",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0022",
+    "job_id": "J0082",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0017",
+    "job_id": "J0163",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0032",
+    "job_id": "J0125",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0025",
+    "job_id": "J0189",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0149",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0026",
+    "job_id": "J0008",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0099",
+    "job_id": "J0104",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0023",
+    "job_id": "J0174",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0024",
+    "job_id": "J0053",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0045",
+    "job_id": "J0158",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0056",
+    "job_id": "J0109",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0016",
+    "job_id": "J0132",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0029",
+    "job_id": "J0013",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0028",
+    "job_id": "J0074",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0090",
+    "job_id": "J0091",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0009",
+    "job_id": "J0136",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0051",
+    "job_id": "J0158",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0074",
+    "job_id": "J0120",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0004",
+    "job_id": "J0086",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0097",
+    "job_id": "J0015",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0096",
+    "job_id": "J0169",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0009",
+    "job_id": "J0144",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0044",
+    "job_id": "J0018",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0070",
+    "job_id": "J0122",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0013",
+    "job_id": "J0009",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0122",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0007",
+    "job_id": "J0006",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0087",
+    "job_id": "J0175",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0099",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0055",
+    "job_id": "J0179",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0056",
+    "job_id": "J0030",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0024",
+    "job_id": "J0087",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0011",
+    "job_id": "J0150",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0001",
+    "job_id": "J0184",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "apply",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0007",
+    "job_id": "J0032",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0040",
+    "job_id": "J0089",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0016",
+    "job_id": "J0155",
+    "timestamp": "2025-10-23T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0084",
+    "job_id": "J0019",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0063",
+    "job_id": "J0180",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0056",
+    "job_id": "J0182",
+    "timestamp": "2025-10-26T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0083",
+    "job_id": "J0062",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0006",
+    "job_id": "J0088",
+    "timestamp": "2025-10-07T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0035",
+    "job_id": "J0020",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0039",
+    "job_id": "J0189",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0092",
+    "job_id": "J0036",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0083",
+    "job_id": "J0195",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0004",
+    "job_id": "J0069",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0010",
+    "job_id": "J0015",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0063",
+    "job_id": "J0004",
+    "timestamp": "2025-10-08T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0057",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0068",
+    "job_id": "J0013",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0003",
+    "job_id": "J0155",
+    "timestamp": "2025-10-11T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0096",
+    "job_id": "J0007",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0054",
+    "job_id": "J0186",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0070",
+    "job_id": "J0099",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0068",
+    "job_id": "J0118",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0097",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0001",
+    "job_id": "J0071",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0031",
+    "job_id": "J0197",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0004",
+    "job_id": "J0157",
+    "timestamp": "2025-10-27T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0083",
+    "job_id": "J0197",
+    "timestamp": "2025-10-16T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0072",
+    "job_id": "J0169",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0056",
+    "job_id": "J0118",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0004",
+    "job_id": "J0091",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0052",
+    "job_id": "J0014",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0008",
+    "job_id": "J0112",
+    "timestamp": "2025-10-30T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0063",
+    "job_id": "J0032",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "save",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0079",
+    "job_id": "J0167",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0023",
+    "job_id": "J0175",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0005",
+    "job_id": "J0141",
+    "timestamp": "2025-10-13T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0032",
+    "job_id": "J0004",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0076",
+    "job_id": "J0060",
+    "timestamp": "2025-10-24T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0014",
+    "job_id": "J0130",
+    "timestamp": "2025-11-02T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0073",
+    "job_id": "J0095",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0009",
+    "job_id": "J0164",
+    "timestamp": "2025-10-22T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0041",
+    "job_id": "J0155",
+    "timestamp": "2025-10-10T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0083",
+    "job_id": "J0095",
+    "timestamp": "2025-10-20T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0020",
+    "job_id": "J0094",
+    "timestamp": "2025-11-03T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0013",
+    "job_id": "J0155",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0027",
+    "job_id": "J0096",
+    "timestamp": "2025-10-09T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0048",
+    "job_id": "J0195",
+    "timestamp": "2025-10-15T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0072",
+    "job_id": "J0128",
+    "timestamp": "2025-10-17T01:13:56.477466",
+    "action": "save",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0068",
+    "job_id": "J0187",
+    "timestamp": "2025-11-01T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0077",
+    "job_id": "J0120",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "click",
+    "device": "tablet",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0040",
+    "job_id": "J0068",
+    "timestamp": "2025-10-29T01:13:56.477466",
+    "action": "apply",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0031",
+    "job_id": "J0084",
+    "timestamp": "2025-10-28T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0058",
+    "job_id": "J0080",
+    "timestamp": "2025-10-12T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0056",
+    "job_id": "J0187",
+    "timestamp": "2025-10-05T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "homepage"
+  },
+  {
+    "member_id": "M0045",
+    "job_id": "J0143",
+    "timestamp": "2025-10-19T01:13:56.477466",
+    "action": "view",
+    "device": "mobile",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0077",
+    "job_id": "J0058",
+    "timestamp": "2025-10-21T01:13:56.477466",
+    "action": "apply",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0072",
+    "job_id": "J0032",
+    "timestamp": "2025-10-06T01:13:56.477466",
+    "action": "click",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0086",
+    "job_id": "J0149",
+    "timestamp": "2025-10-14T01:13:56.477466",
+    "action": "view",
+    "device": "tablet",
+    "slot": "search"
+  },
+  {
+    "member_id": "M0036",
+    "job_id": "J0087",
+    "timestamp": "2025-10-25T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0053",
+    "job_id": "J0129",
+    "timestamp": "2025-10-31T01:13:56.477466",
+    "action": "click",
+    "device": "mobile",
+    "slot": "email"
+  },
+  {
+    "member_id": "M0023",
+    "job_id": "J0116",
+    "timestamp": "2025-11-04T01:13:56.477466",
+    "action": "view",
+    "device": "desktop",
+    "slot": "recommendations"
+  },
+  {
+    "member_id": "M0033",
+    "job_id": "J0195",
+    "timestamp": "2025-10-18T01:13:56.477466",
+    "action": "save",
+    "device": "mobile",
+    "slot": "homepage"
+  }
+]

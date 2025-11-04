@@ -1,0 +1,5679 @@
+[
+  {
+    "member_id": "M0000",
+    "name": "Professional 1",
+    "current_title": "Engineering Manager",
+    "past_titles": [
+      "Principal Engineer",
+      "Engineering Team Lead",
+      "Lead Data Scientist",
+      "Principal Data Scientist",
+      "Lead Software Engineer"
+    ],
+    "skills": [
+      "Python",
+      "Java",
+      "TypeScript",
+      "Scrum",
+      "Django",
+      "SQL",
+      "Agile",
+      "Project Management",
+      "Vue.js",
+      "Angular",
+      "React",
+      "Node.js",
+      "NoSQL",
+      "Leadership",
+      "JavaScript"
+    ],
+    "seniority": "Director",
+    "experience_years": 16,
+    "education": "Master",
+    "university": "Cornell",
+    "certifications": [],
+    "bio": "Experienced Engineering Manager with 16 years in Media & Entertainment, Fintech. Specialized in Python, Java, TypeScript. ",
+    "industries": [
+      "Media & Entertainment",
+      "Fintech",
+      "Consulting"
+    ],
+    "preferred_industries": [
+      "Consulting",
+      "Biotech"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "country": "India",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.3715471935638941,
+    "profile_completeness": 0.8139781901912012,
+    "connections": 785,
+    "recommendations_received": 11
+  },
+  {
+    "member_id": "M0001",
+    "name": "Professional 2",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Senior DevOps Engineer",
+      "Lead Data Scientist",
+      "Senior Data Scientist",
+      "Lead Software Engineer"
+    ],
+    "skills": [
+      "TypeScript",
+      "Problem Solving",
+      "Java",
+      "Python",
+      "NoSQL",
+      "Team Collaboration",
+      "React",
+      "Project Management",
+      "Angular",
+      "Node.js",
+      "Scrum",
+      "SQL",
+      "Vue.js",
+      "JavaScript",
+      "Django"
+    ],
+    "seniority": "Principal",
+    "experience_years": 16,
+    "education": "PhD",
+    "university": "University of Toronto",
+    "certifications": [
+      "Scrum Master",
+      "AWS Certified Solutions Architect",
+      "PMP"
+    ],
+    "bio": "Experienced Principal Engineer with 16 years in Consulting, Cybersecurity. Specialized in TypeScript, Problem Solving, Java. Certified in Scrum Master.",
+    "industries": [
+      "Consulting",
+      "Cybersecurity",
+      "Education Technology"
+    ],
+    "preferred_industries": [
+      "Media & Entertainment",
+      "Retail",
+      "Fintech",
+      "E-commerce"
+    ],
+    "location": {
+      "city": "London",
+      "country": "UK",
+      "lat": 51.5074,
+      "lon": -0.1278
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.6235821482957811,
+    "profile_completeness": 0.7809843480352834,
+    "connections": 1945,
+    "recommendations_received": 20
+  },
+  {
+    "member_id": "M0002",
+    "name": "Professional 3",
+    "current_title": "Senior Engineering Manager",
+    "past_titles": [
+      "Principal Engineer",
+      "Lead Software Engineer",
+      "Lead Data Scientist",
+      "Staff Engineer",
+      "Technical Lead"
+    ],
+    "skills": [
+      "Problem Solving",
+      "Vue.js",
+      "TypeScript",
+      "NoSQL",
+      "Node.js",
+      "Angular",
+      "SQL",
+      "Java",
+      "JavaScript",
+      "Django",
+      "React",
+      "Leadership",
+      "Communication",
+      "Python"
+    ],
+    "seniority": "Director",
+    "experience_years": 23,
+    "education": "Master",
+    "university": "Imperial College London",
+    "certifications": [
+      "Data Science Certification"
+    ],
+    "bio": "Experienced Senior Engineering Manager with 23 years in Fintech, E-commerce. Specialized in Problem Solving, Vue.js, TypeScript. Certified in Data Science Certification.",
+    "industries": [
+      "Fintech",
+      "E-commerce",
+      "Healthcare"
+    ],
+    "preferred_industries": [
+      "E-commerce",
+      "Healthcare"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.8544555550540749,
+    "profile_completeness": 0.8266479900399052,
+    "connections": 180,
+    "recommendations_received": 12
+  },
+  {
+    "member_id": "M0003",
+    "name": "Professional 4",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Backend Developer",
+      "Senior Software Engineer",
+      "Senior Data Scientist"
+    ],
+    "skills": [
+      "Angular",
+      "JavaScript",
+      "Node.js",
+      "Python",
+      "React",
+      "Django",
+      "Project Management",
+      "Java",
+      "Leadership",
+      "Vue.js",
+      "SQL",
+      "Problem Solving",
+      "Scrum",
+      "TypeScript",
+      "NoSQL"
+    ],
+    "seniority": "Lead",
+    "experience_years": 15,
+    "education": "Bachelor",
+    "university": "Stanford University",
+    "certifications": [],
+    "bio": "Experienced Principal Engineer with 15 years in Cybersecurity, Manufacturing. Specialized in Angular, JavaScript, Node.js. ",
+    "industries": [
+      "Cybersecurity",
+      "Manufacturing",
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Telecommunications",
+      "E-commerce",
+      "Technology"
+    ],
+    "location": {
+      "city": "Boston",
+      "country": "USA",
+      "lat": 42.3601,
+      "lon": -71.0589
+    },
+    "open_to_work": true,
+    "remote_preference": "remote",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.3599574164475151,
+    "profile_completeness": 0.8457971389949841,
+    "connections": 191,
+    "recommendations_received": 17
+  },
+  {
+    "member_id": "M0004",
+    "name": "Professional 5",
+    "current_title": "Product Designer",
+    "past_titles": [
+      "Technical Support Engineer",
+      "Associate Data Analyst"
+    ],
+    "skills": [
+      "Django",
+      "SQL",
+      "Angular",
+      "TypeScript",
+      "React",
+      "Vue.js",
+      "Java",
+      "JavaScript",
+      "NoSQL",
+      "Node.js",
+      "Python"
+    ],
+    "seniority": "Mid",
+    "experience_years": 3,
+    "education": "Self-taught",
+    "university": null,
+    "certifications": [],
+    "bio": "Experienced Product Designer with 3 years in SaaS. Specialized in Django, SQL, Angular. ",
+    "industries": [
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "Manufacturing",
+      "E-commerce"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.3147239820049412,
+    "profile_completeness": 0.8661764567273439,
+    "connections": 1255,
+    "recommendations_received": 7
+  },
+  {
+    "member_id": "M0005",
+    "name": "Professional 6",
+    "current_title": "Junior Software Engineer",
+    "past_titles": [],
+    "skills": [
+      "Java",
+      "Python",
+      "Vue.js",
+      "NoSQL",
+      "React",
+      "Node.js",
+      "JavaScript",
+      "TypeScript",
+      "SQL",
+      "Angular",
+      "Django"
+    ],
+    "seniority": "Entry",
+    "experience_years": 0,
+    "education": "Bootcamp",
+    "university": null,
+    "certifications": [],
+    "bio": "Experienced Junior Software Engineer with 0 years in Gaming. Specialized in Java, Python, Vue.js. ",
+    "industries": [
+      "Gaming"
+    ],
+    "preferred_industries": [
+      "E-commerce",
+      "Financial Services"
+    ],
+    "location": {
+      "city": "Berlin",
+      "country": "Germany",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 60000,
+    "salary_max": 90000,
+    "engagement_score": 0.5480082966126876,
+    "profile_completeness": 0.8233306828149214,
+    "connections": 1819,
+    "recommendations_received": 1
+  },
+  {
+    "member_id": "M0006",
+    "name": "Professional 7",
+    "current_title": "Engineering Manager",
+    "past_titles": [
+      "Principal Data Scientist",
+      "Principal Engineer",
+      "Distinguished Engineer"
+    ],
+    "skills": [
+      "Django",
+      "Node.js",
+      "JavaScript",
+      "Angular",
+      "NoSQL",
+      "React",
+      "TypeScript",
+      "Java",
+      "Python",
+      "SQL",
+      "Team Collaboration",
+      "Communication",
+      "Vue.js"
+    ],
+    "seniority": "Director",
+    "experience_years": 25,
+    "education": "Master",
+    "university": "Stanford University",
+    "certifications": [
+      "Certified Kubernetes Administrator"
+    ],
+    "bio": "Experienced Engineering Manager with 25 years in Healthcare, SaaS. Specialized in Django, Node.js, JavaScript. Certified in Certified Kubernetes Administrator.",
+    "industries": [
+      "Healthcare",
+      "SaaS",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "E-commerce",
+      "Gaming"
+    ],
+    "location": {
+      "city": "Sydney",
+      "country": "Australia",
+      "lat": -33.8688,
+      "lon": 151.2093
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.931710005857384,
+    "profile_completeness": 0.7493911364204581,
+    "connections": 54,
+    "recommendations_received": 12
+  },
+  {
+    "member_id": "M0007",
+    "name": "Professional 8",
+    "current_title": "Senior Full Stack Developer",
+    "past_titles": [
+      "Junior Frontend Developer",
+      "Associate Data Analyst",
+      "Frontend Developer"
+    ],
+    "skills": [
+      "SQL",
+      "Problem Solving",
+      "Django",
+      "Python",
+      "Vue.js",
+      "Communication",
+      "Node.js",
+      "React",
+      "TypeScript",
+      "Java",
+      "Angular",
+      "JavaScript"
+    ],
+    "seniority": "Senior",
+    "experience_years": 8,
+    "education": "Bachelor",
+    "university": "MIT",
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "PMP"
+    ],
+    "bio": "Experienced Senior Full Stack Developer with 8 years in Healthcare, Cybersecurity. Specialized in SQL, Problem Solving, Django. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Healthcare",
+      "Cybersecurity"
+    ],
+    "preferred_industries": [
+      "Financial Services",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0853,
+      "lon": 34.7818
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.7601612151307657,
+    "profile_completeness": 0.8695680771532268,
+    "connections": 697,
+    "recommendations_received": 8
+  },
+  {
+    "member_id": "M0008",
+    "name": "Professional 9",
+    "current_title": "Data Analyst",
+    "past_titles": [
+      "QA Engineer",
+      "Associate Data Analyst"
+    ],
+    "skills": [
+      "Pandas",
+      "MLOps",
+      "JavaScript",
+      "Python",
+      "NoSQL",
+      "Machine Learning",
+      "Java",
+      "NLP",
+      "NumPy",
+      "R",
+      "Deep Learning",
+      "Power BI",
+      "TensorFlow",
+      "Jupyter"
+    ],
+    "seniority": "Mid",
+    "experience_years": 4,
+    "education": "Master",
+    "university": "University of Toronto",
+    "certifications": [],
+    "bio": "Experienced Data Analyst with 4 years in Telecommunications. Specialized in Pandas, MLOps, JavaScript. ",
+    "industries": [
+      "Telecommunications"
+    ],
+    "preferred_industries": [
+      "SaaS",
+      "Gaming"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.728174436008165,
+    "profile_completeness": 0.9961699190894513,
+    "connections": 1389,
+    "recommendations_received": 16
+  },
+  {
+    "member_id": "M0009",
+    "name": "Professional 10",
+    "current_title": "Technical Support Engineer",
+    "past_titles": [],
+    "skills": [
+      "NoSQL",
+      "Java",
+      "JavaScript",
+      "React",
+      "Python",
+      "Angular",
+      "Node.js",
+      "SQL",
+      "TypeScript",
+      "Django",
+      "Vue.js"
+    ],
+    "seniority": "Entry",
+    "experience_years": 2,
+    "education": "PhD",
+    "university": "Carnegie Mellon",
+    "certifications": [],
+    "bio": "Experienced Technical Support Engineer with 2 years in Retail. Specialized in NoSQL, Java, JavaScript. ",
+    "industries": [
+      "Retail"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "Education Technology",
+      "Gaming",
+      "Technology"
+    ],
+    "location": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lon": 139.6503
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 60000,
+    "salary_max": 90000,
+    "engagement_score": 0.8805436625605534,
+    "profile_completeness": 0.713226028539715,
+    "connections": 733,
+    "recommendations_received": 4
+  },
+  {
+    "member_id": "M0010",
+    "name": "Professional 11",
+    "current_title": "Senior Engineering Manager",
+    "past_titles": [
+      "Staff Engineer",
+      "Principal Data Scientist",
+      "Principal Engineer",
+      "Lead Software Engineer",
+      "Principal Engineer"
+    ],
+    "skills": [
+      "Python",
+      "Vue.js",
+      "SQL",
+      "Django",
+      "JavaScript",
+      "Angular",
+      "Java",
+      "Communication",
+      "NoSQL",
+      "React",
+      "Project Management",
+      "Node.js",
+      "TypeScript"
+    ],
+    "seniority": "Director",
+    "experience_years": 19,
+    "education": "Master",
+    "university": "University of Washington",
+    "certifications": [
+      "PMP",
+      "Scrum Master"
+    ],
+    "bio": "Experienced Senior Engineering Manager with 19 years in E-commerce, Media & Entertainment. Specialized in Python, Vue.js, SQL. Certified in PMP.",
+    "industries": [
+      "E-commerce",
+      "Media & Entertainment",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Manufacturing",
+      "Gaming"
+    ],
+    "location": {
+      "city": "Sydney",
+      "country": "Australia",
+      "lat": -33.8688,
+      "lon": 151.2093
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.983344223051674,
+    "profile_completeness": 0.9432315159821191,
+    "connections": 1855,
+    "recommendations_received": 13
+  },
+  {
+    "member_id": "M0011",
+    "name": "Professional 12",
+    "current_title": "Junior Frontend Developer",
+    "past_titles": [],
+    "skills": [
+      "JIRA",
+      "Webpack",
+      "Git",
+      "Vue.js",
+      "Angular",
+      "React",
+      "Java",
+      "Confluence",
+      "Python",
+      "CSS3",
+      "Tailwind",
+      "HTML5",
+      "Redux",
+      "Next.js"
+    ],
+    "seniority": "Entry",
+    "experience_years": 0,
+    "education": "Master",
+    "university": "Carnegie Mellon",
+    "certifications": [],
+    "bio": "Experienced Junior Frontend Developer with 0 years in Technology. Specialized in JIRA, Webpack, Git. ",
+    "industries": [
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Consulting",
+      "Cloud Computing",
+      "Media & Entertainment",
+      "Education Technology"
+    ],
+    "location": {
+      "city": "Toronto",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 60000,
+    "salary_max": 90000,
+    "engagement_score": 0.5458022903579265,
+    "profile_completeness": 0.8528217026584112,
+    "connections": 1441,
+    "recommendations_received": 17
+  },
+  {
+    "member_id": "M0012",
+    "name": "Professional 13",
+    "current_title": "Senior Software Engineer",
+    "past_titles": [
+      "Frontend Developer",
+      "QA Engineer",
+      "DevOps Engineer"
+    ],
+    "skills": [
+      "Vue.js",
+      "Leadership",
+      "Scrum",
+      "Angular",
+      "Django",
+      "Java",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "JavaScript",
+      "Python",
+      "NoSQL",
+      "SQL"
+    ],
+    "seniority": "Senior",
+    "experience_years": 5,
+    "education": "Bachelor",
+    "university": "University of Washington",
+    "certifications": [],
+    "bio": "Experienced Senior Software Engineer with 5 years in Consulting, Media & Entertainment. Specialized in Vue.js, Leadership, Scrum. ",
+    "industries": [
+      "Consulting",
+      "Media & Entertainment"
+    ],
+    "preferred_industries": [
+      "Cybersecurity",
+      "Telecommunications",
+      "Media & Entertainment",
+      "Cloud Computing"
+    ],
+    "location": {
+      "city": "Boston",
+      "country": "USA",
+      "lat": 42.3601,
+      "lon": -71.0589
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.6549857528246883,
+    "profile_completeness": 0.9000678712317189,
+    "connections": 718,
+    "recommendations_received": 12
+  },
+  {
+    "member_id": "M0013",
+    "name": "Professional 14",
+    "current_title": "CTO",
+    "past_titles": [
+      "Engineering Team Lead",
+      "Principal Data Scientist",
+      "Principal Engineer"
+    ],
+    "skills": [
+      "SQL",
+      "React",
+      "Angular",
+      "Django",
+      "Python",
+      "Team Collaboration",
+      "NoSQL",
+      "Java",
+      "TypeScript",
+      "Node.js",
+      "JavaScript",
+      "Project Management",
+      "Vue.js",
+      "Communication"
+    ],
+    "seniority": "Director",
+    "experience_years": 19,
+    "education": "Master",
+    "university": "NUS",
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "Azure Administrator",
+      "PMP"
+    ],
+    "bio": "Experienced CTO with 19 years in Cloud Computing, Biotech. Specialized in SQL, React, Angular. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Cloud Computing",
+      "Biotech",
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "Cybersecurity",
+      "Financial Services",
+      "Gaming",
+      "Biotech"
+    ],
+    "location": {
+      "city": "Sydney",
+      "country": "Australia",
+      "lat": -33.8688,
+      "lon": 151.2093
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.7709569693900169,
+    "profile_completeness": 0.7673921997991865,
+    "connections": 457,
+    "recommendations_received": 4
+  },
+  {
+    "member_id": "M0014",
+    "name": "Professional 15",
+    "current_title": "Associate Data Analyst",
+    "past_titles": [],
+    "skills": [
+      "SQL",
+      "JavaScript",
+      "Pandas",
+      "R",
+      "PyTorch",
+      "Statistics",
+      "Scikit-learn",
+      "Jupyter",
+      "Machine Learning",
+      "NoSQL",
+      "MLOps",
+      "Python",
+      "Java",
+      "Tableau",
+      "NLP"
+    ],
+    "seniority": "Entry",
+    "experience_years": 0,
+    "education": "Self-taught",
+    "university": null,
+    "certifications": [],
+    "bio": "Experienced Associate Data Analyst with 0 years in SaaS. Specialized in SQL, JavaScript, Pandas. ",
+    "industries": [
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "Manufacturing",
+      "SaaS"
+    ],
+    "location": {
+      "city": "London",
+      "country": "UK",
+      "lat": 51.5074,
+      "lon": -0.1278
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 60000,
+    "salary_max": 90000,
+    "engagement_score": 0.3933373738899202,
+    "profile_completeness": 0.839392971249471,
+    "connections": 1137,
+    "recommendations_received": 17
+  },
+  {
+    "member_id": "M0015",
+    "name": "Professional 16",
+    "current_title": "Distinguished Engineer",
+    "past_titles": [
+      "Senior DevOps Engineer",
+      "Senior Full Stack Developer",
+      "Technical Lead",
+      "Senior Software Engineer"
+    ],
+    "skills": [
+      "React",
+      "Problem Solving",
+      "Django",
+      "Node.js",
+      "TypeScript",
+      "Communication",
+      "NoSQL",
+      "Python",
+      "Vue.js",
+      "JavaScript",
+      "Java",
+      "SQL",
+      "Agile",
+      "Angular"
+    ],
+    "seniority": "Principal",
+    "experience_years": 17,
+    "education": "Master",
+    "university": "MIT",
+    "certifications": [],
+    "bio": "Experienced Distinguished Engineer with 17 years in Education Technology, Healthcare. Specialized in React, Problem Solving, Django. ",
+    "industries": [
+      "Education Technology",
+      "Healthcare",
+      "E-commerce"
+    ],
+    "preferred_industries": [
+      "Consulting",
+      "Financial Services"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.5853195587666107,
+    "profile_completeness": 0.8627833421511746,
+    "connections": 901,
+    "recommendations_received": 1
+  },
+  {
+    "member_id": "M0016",
+    "name": "Professional 17",
+    "current_title": "Backend Developer",
+    "past_titles": [
+      "Technical Support Engineer"
+    ],
+    "skills": [
+      "Express.js",
+      "Python",
+      "Flask",
+      "Django",
+      "Spring Boot",
+      "FastAPI",
+      "Ruby on Rails",
+      "SQL",
+      "MongoDB",
+      "Java",
+      "Node.js",
+      "NoSQL",
+      "JavaScript"
+    ],
+    "seniority": "Mid",
+    "experience_years": 5,
+    "education": "Bootcamp",
+    "university": null,
+    "certifications": [],
+    "bio": "Experienced Backend Developer with 5 years in Technology, Consulting. Specialized in Express.js, Python, Flask. ",
+    "industries": [
+      "Technology",
+      "Consulting"
+    ],
+    "preferred_industries": [
+      "Biotech",
+      "Fintech",
+      "Healthcare"
+    ],
+    "location": {
+      "city": "Seattle",
+      "country": "USA",
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.9865053842632463,
+    "profile_completeness": 0.8602370888597513,
+    "connections": 1907,
+    "recommendations_received": 12
+  },
+  {
+    "member_id": "M0017",
+    "name": "Professional 18",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Technical Lead",
+      "Senior Full Stack Developer",
+      "Lead QA Engineer",
+      "Lead Software Engineer"
+    ],
+    "skills": [
+      "Vue.js",
+      "Communication",
+      "Angular",
+      "React",
+      "Agile",
+      "NoSQL",
+      "Java",
+      "TypeScript",
+      "Python",
+      "Django",
+      "Problem Solving",
+      "Node.js",
+      "SQL",
+      "JavaScript"
+    ],
+    "seniority": "Principal",
+    "experience_years": 12,
+    "education": "Master",
+    "university": "Stanford University",
+    "certifications": [
+      "Google Cloud Professional",
+      "Data Science Certification",
+      "Scrum Master"
+    ],
+    "bio": "Experienced Principal Engineer with 12 years in Technology, E-commerce. Specialized in Vue.js, Communication, Angular. Certified in Google Cloud Professional.",
+    "industries": [
+      "Technology",
+      "E-commerce",
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "E-commerce",
+      "Telecommunications",
+      "Cloud Computing"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "country": "India",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.7896254798723055,
+    "profile_completeness": 0.9300694295068722,
+    "connections": 393,
+    "recommendations_received": 19
+  },
+  {
+    "member_id": "M0018",
+    "name": "Professional 19",
+    "current_title": "Principal Data Scientist",
+    "past_titles": [
+      "Lead Data Scientist",
+      "Lead Software Engineer",
+      "Principal Engineer",
+      "Senior Full Stack Developer"
+    ],
+    "skills": [
+      "Team Collaboration",
+      "NoSQL",
+      "Scikit-learn",
+      "Machine Learning",
+      "Computer Vision",
+      "SQL",
+      "Agile",
+      "Java",
+      "Data Analysis",
+      "R",
+      "MLOps",
+      "TensorFlow",
+      "Tableau",
+      "NLP",
+      "Pandas",
+      "NumPy",
+      "Python",
+      "PyTorch",
+      "Leadership",
+      "Power BI",
+      "Jupyter",
+      "Communication",
+      "Statistics",
+      "JavaScript",
+      "Deep Learning"
+    ],
+    "seniority": "Principal",
+    "experience_years": 13,
+    "education": "Master",
+    "university": "Georgia Tech",
+    "certifications": [
+      "Certified Kubernetes Administrator",
+      "Data Science Certification"
+    ],
+    "bio": "Experienced Principal Data Scientist with 13 years in Retail, Telecommunications. Specialized in Team Collaboration, NoSQL, Scikit-learn. Certified in Certified Kubernetes Administrator.",
+    "industries": [
+      "Retail",
+      "Telecommunications",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Retail",
+      "Media & Entertainment",
+      "Gaming",
+      "E-commerce"
+    ],
+    "location": {
+      "city": "Seattle",
+      "country": "USA",
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "open_to_work": false,
+    "remote_preference": "remote",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.49524977443472906,
+    "profile_completeness": 0.8352406000581312,
+    "connections": 1586,
+    "recommendations_received": 14
+  },
+  {
+    "member_id": "M0019",
+    "name": "Professional 20",
+    "current_title": "Staff Engineer",
+    "past_titles": [
+      "Senior Full Stack Developer",
+      "Senior Software Engineer",
+      "Technical Lead"
+    ],
+    "skills": [
+      "React",
+      "SQL",
+      "Communication",
+      "Project Management",
+      "Django",
+      "Python",
+      "TypeScript",
+      "Problem Solving",
+      "Java",
+      "Node.js",
+      "NoSQL",
+      "JavaScript",
+      "Angular",
+      "Vue.js"
+    ],
+    "seniority": "Principal",
+    "experience_years": 18,
+    "education": "Master",
+    "university": "ETH Zurich",
+    "certifications": [],
+    "bio": "Experienced Staff Engineer with 18 years in SaaS, Biotech. Specialized in React, SQL, Communication. ",
+    "industries": [
+      "SaaS",
+      "Biotech",
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Biotech",
+      "Fintech"
+    ],
+    "location": {
+      "city": "Sydney",
+      "country": "Australia",
+      "lat": -33.8688,
+      "lon": 151.2093
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.5143442210910618,
+    "profile_completeness": 0.8744666755997101,
+    "connections": 1019,
+    "recommendations_received": 17
+  },
+  {
+    "member_id": "M0020",
+    "name": "Professional 21",
+    "current_title": "Distinguished Engineer",
+    "past_titles": [
+      "Senior Software Engineer",
+      "Senior Full Stack Developer",
+      "Principal Engineer",
+      "Technical Lead"
+    ],
+    "skills": [
+      "Java",
+      "Communication",
+      "Django",
+      "JavaScript",
+      "TypeScript",
+      "SQL",
+      "Node.js",
+      "NoSQL",
+      "Vue.js",
+      "React",
+      "Angular",
+      "Python",
+      "Leadership",
+      "Team Collaboration"
+    ],
+    "seniority": "Principal",
+    "experience_years": 17,
+    "education": "PhD",
+    "university": "UC Berkeley",
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "Data Science Certification"
+    ],
+    "bio": "Experienced Distinguished Engineer with 17 years in Telecommunications, Technology. Specialized in Java, Communication, Django. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Telecommunications",
+      "Technology",
+      "Fintech"
+    ],
+    "preferred_industries": [
+      "Telecommunications",
+      "Fintech",
+      "Healthcare",
+      "Cybersecurity"
+    ],
+    "location": {
+      "city": "Berlin",
+      "country": "Germany",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.37181135275143246,
+    "profile_completeness": 0.7036796210126524,
+    "connections": 632,
+    "recommendations_received": 15
+  },
+  {
+    "member_id": "M0021",
+    "name": "Professional 22",
+    "current_title": "Technical Lead",
+    "past_titles": [
+      "Senior Software Engineer",
+      "Lead QA Engineer"
+    ],
+    "skills": [
+      "Java",
+      "SQL",
+      "NoSQL",
+      "Leadership",
+      "Python",
+      "JavaScript",
+      "Django",
+      "Angular",
+      "React",
+      "Node.js",
+      "Team Collaboration",
+      "TypeScript",
+      "Vue.js",
+      "Agile"
+    ],
+    "seniority": "Lead",
+    "experience_years": 15,
+    "education": "Bachelor",
+    "university": "Cornell",
+    "certifications": [],
+    "bio": "Experienced Technical Lead with 15 years in Manufacturing, Biotech. Specialized in Java, SQL, NoSQL. ",
+    "industries": [
+      "Manufacturing",
+      "Biotech",
+      "Retail"
+    ],
+    "preferred_industries": [
+      "Telecommunications",
+      "Gaming",
+      "Cloud Computing"
+    ],
+    "location": {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3676,
+      "lon": 4.9041
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.6980406294369632,
+    "profile_completeness": 0.7180690913117622,
+    "connections": 1565,
+    "recommendations_received": 3
+  },
+  {
+    "member_id": "M0022",
+    "name": "Professional 23",
+    "current_title": "Frontend Developer",
+    "past_titles": [
+      "Associate Data Analyst"
+    ],
+    "skills": [
+      "React",
+      "Next.js",
+      "Java",
+      "Confluence",
+      "Python",
+      "CSS3",
+      "Tailwind",
+      "HTML5",
+      "Angular",
+      "Vue.js",
+      "Webpack",
+      "Redux",
+      "JIRA"
+    ],
+    "seniority": "Mid",
+    "experience_years": 3,
+    "education": "PhD",
+    "university": "Georgia Tech",
+    "certifications": [],
+    "bio": "Experienced Frontend Developer with 3 years in SaaS. Specialized in React, Next.js, Java. ",
+    "industries": [
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "Manufacturing",
+      "SaaS"
+    ],
+    "location": {
+      "city": "Toronto",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.5975972762729481,
+    "profile_completeness": 0.8633687136131736,
+    "connections": 1376,
+    "recommendations_received": 4
+  },
+  {
+    "member_id": "M0023",
+    "name": "Professional 24",
+    "current_title": "Senior Software Engineer",
+    "past_titles": [
+      "Frontend Developer",
+      "DevOps Engineer"
+    ],
+    "skills": [
+      "Node.js",
+      "Project Management",
+      "React",
+      "Problem Solving",
+      "Angular",
+      "Scrum",
+      "Django",
+      "Agile",
+      "TypeScript",
+      "Python",
+      "SQL",
+      "Vue.js",
+      "Java"
+    ],
+    "seniority": "Senior",
+    "experience_years": 6,
+    "education": "Master",
+    "university": "IIT Delhi",
+    "certifications": [],
+    "bio": "Experienced Senior Software Engineer with 6 years in Retail, Technology. Specialized in Node.js, Project Management, React. ",
+    "industries": [
+      "Retail",
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Technology",
+      "Biotech",
+      "Cybersecurity",
+      "Education Technology"
+    ],
+    "location": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lon": 139.6503
+    },
+    "open_to_work": true,
+    "remote_preference": "remote",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.8341763029201938,
+    "profile_completeness": 0.7525572183813918,
+    "connections": 1112,
+    "recommendations_received": 20
+  },
+  {
+    "member_id": "M0024",
+    "name": "Professional 25",
+    "current_title": "Lead Data Scientist",
+    "past_titles": [
+      "Data Analyst",
+      "Frontend Developer",
+      "Senior Data Scientist",
+      "DevOps Engineer"
+    ],
+    "skills": [
+      "Machine Learning",
+      "TensorFlow",
+      "MLOps",
+      "R",
+      "NumPy",
+      "Computer Vision",
+      "Statistics",
+      "Java",
+      "Pandas",
+      "Jupyter",
+      "Problem Solving",
+      "Deep Learning",
+      "NoSQL",
+      "SQL",
+      "PyTorch",
+      "NLP",
+      "Python",
+      "Data Analysis",
+      "Tableau",
+      "Project Management",
+      "Power BI",
+      "Scikit-learn",
+      "JavaScript",
+      "Agile"
+    ],
+    "seniority": "Lead",
+    "experience_years": 12,
+    "education": "Master",
+    "university": "University of Washington",
+    "certifications": [],
+    "bio": "Experienced Lead Data Scientist with 12 years in SaaS, Biotech. Specialized in Machine Learning, TensorFlow, MLOps. ",
+    "industries": [
+      "SaaS",
+      "Biotech",
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Education Technology",
+      "SaaS",
+      "Cloud Computing",
+      "Manufacturing"
+    ],
+    "location": {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3676,
+      "lon": 4.9041
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.3849982583538339,
+    "profile_completeness": 0.9919440447465083,
+    "connections": 1296,
+    "recommendations_received": 7
+  },
+  {
+    "member_id": "M0025",
+    "name": "Professional 26",
+    "current_title": "Director of Engineering",
+    "past_titles": [
+      "Lead Software Engineer",
+      "Principal Data Scientist",
+      "Distinguished Engineer",
+      "Lead Data Scientist",
+      "Staff Engineer"
+    ],
+    "skills": [
+      "Leadership",
+      "React",
+      "Django",
+      "Project Management",
+      "Angular",
+      "Node.js",
+      "Communication",
+      "Java",
+      "TypeScript",
+      "NoSQL",
+      "SQL",
+      "Vue.js",
+      "Python",
+      "JavaScript"
+    ],
+    "seniority": "Director",
+    "experience_years": 17,
+    "education": "Master",
+    "university": "Harvard",
+    "certifications": [
+      "Azure Administrator"
+    ],
+    "bio": "Experienced Director of Engineering with 17 years in Gaming, Media & Entertainment. Specialized in Leadership, React, Django. Certified in Azure Administrator.",
+    "industries": [
+      "Gaming",
+      "Media & Entertainment",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Telecommunications",
+      "Gaming",
+      "Cloud Computing",
+      "SaaS"
+    ],
+    "location": {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0853,
+      "lon": 34.7818
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.9056824162901698,
+    "profile_completeness": 0.8339642179129583,
+    "connections": 1041,
+    "recommendations_received": 11
+  },
+  {
+    "member_id": "M0026",
+    "name": "Professional 27",
+    "current_title": "Lead QA Engineer",
+    "past_titles": [
+      "Associate Data Analyst",
+      "Product Designer",
+      "Backend Developer"
+    ],
+    "skills": [
+      "Python",
+      "Vue.js",
+      "Communication",
+      "Node.js",
+      "Angular",
+      "NoSQL",
+      "JavaScript",
+      "Scrum",
+      "Team Collaboration",
+      "Java",
+      "React",
+      "Django",
+      "SQL",
+      "Agile",
+      "TypeScript"
+    ],
+    "seniority": "Senior",
+    "experience_years": 9,
+    "education": "Master",
+    "university": "Stanford University",
+    "certifications": [
+      "AWS Certified Solutions Architect"
+    ],
+    "bio": "Experienced Lead QA Engineer with 9 years in Education Technology, Consulting. Specialized in Python, Vue.js, Communication. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Education Technology",
+      "Consulting"
+    ],
+    "preferred_industries": [
+      "Retail",
+      "Media & Entertainment",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Boston",
+      "country": "USA",
+      "lat": 42.3601,
+      "lon": -71.0589
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.7548856568054907,
+    "profile_completeness": 0.9555295877052075,
+    "connections": 1795,
+    "recommendations_received": 17
+  },
+  {
+    "member_id": "M0027",
+    "name": "Professional 28",
+    "current_title": "Engineering Team Lead",
+    "past_titles": [
+      "Senior Software Engineer",
+      "DevOps Engineer",
+      "Senior Data Scientist",
+      "Senior DevOps Engineer"
+    ],
+    "skills": [
+      "Java",
+      "Problem Solving",
+      "NoSQL",
+      "Project Management",
+      "Leadership",
+      "Node.js",
+      "JavaScript",
+      "React",
+      "Python",
+      "Angular",
+      "Django",
+      "Vue.js",
+      "Communication",
+      "SQL",
+      "TypeScript"
+    ],
+    "seniority": "Lead",
+    "experience_years": 13,
+    "education": "Bachelor",
+    "university": "Carnegie Mellon",
+    "certifications": [
+      "Google Cloud Professional"
+    ],
+    "bio": "Experienced Engineering Team Lead with 13 years in Gaming, Telecommunications. Specialized in Java, Problem Solving, NoSQL. Certified in Google Cloud Professional.",
+    "industries": [
+      "Gaming",
+      "Telecommunications",
+      "Cybersecurity"
+    ],
+    "preferred_industries": [
+      "Biotech",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Seattle",
+      "country": "USA",
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "open_to_work": true,
+    "remote_preference": "hybrid",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.6483670766575658,
+    "profile_completeness": 0.8749471391956158,
+    "connections": 525,
+    "recommendations_received": 14
+  },
+  {
+    "member_id": "M0028",
+    "name": "Professional 29",
+    "current_title": "VP of Engineering",
+    "past_titles": [
+      "Lead Software Engineer",
+      "Staff Engineer",
+      "Technical Lead",
+      "Principal Engineer"
+    ],
+    "skills": [
+      "React",
+      "NoSQL",
+      "Angular",
+      "Communication",
+      "Problem Solving",
+      "Node.js",
+      "Agile",
+      "TypeScript",
+      "SQL",
+      "Leadership",
+      "Python",
+      "Java",
+      "Vue.js",
+      "JavaScript",
+      "Django"
+    ],
+    "seniority": "Director",
+    "experience_years": 19,
+    "education": "PhD",
+    "university": "Stanford University",
+    "certifications": [
+      "Data Science Certification",
+      "Scrum Master",
+      "AWS Certified Solutions Architect"
+    ],
+    "bio": "Experienced VP of Engineering with 19 years in Biotech, Education Technology. Specialized in React, NoSQL, Angular. Certified in Data Science Certification.",
+    "industries": [
+      "Biotech",
+      "Education Technology",
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "Gaming",
+      "Education Technology",
+      "Biotech"
+    ],
+    "location": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lon": 139.6503
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.7249454987149861,
+    "profile_completeness": 0.8056962867505949,
+    "connections": 1353,
+    "recommendations_received": 6
+  },
+  {
+    "member_id": "M0029",
+    "name": "Professional 30",
+    "current_title": "Principal Data Scientist",
+    "past_titles": [
+      "Lead Software Engineer",
+      "Principal Engineer",
+      "Senior Full Stack Developer"
+    ],
+    "skills": [
+      "Deep Learning",
+      "JavaScript",
+      "Computer Vision",
+      "MLOps",
+      "R",
+      "TensorFlow",
+      "PyTorch",
+      "Problem Solving",
+      "Statistics",
+      "NLP",
+      "Tableau",
+      "Power BI",
+      "Data Analysis",
+      "NumPy",
+      "Scrum",
+      "NoSQL",
+      "Jupyter",
+      "Machine Learning",
+      "SQL",
+      "Scikit-learn",
+      "Python",
+      "Java",
+      "Pandas"
+    ],
+    "seniority": "Principal",
+    "experience_years": 16,
+    "education": "Master",
+    "university": "University of Washington",
+    "certifications": [
+      "Data Science Certification"
+    ],
+    "bio": "Experienced Principal Data Scientist with 16 years in Biotech, Gaming. Specialized in Deep Learning, JavaScript, Computer Vision. Certified in Data Science Certification.",
+    "industries": [
+      "Biotech",
+      "Gaming",
+      "Cloud Computing"
+    ],
+    "preferred_industries": [
+      "Technology",
+      "Education Technology",
+      "Retail"
+    ],
+    "location": {
+      "city": "London",
+      "country": "UK",
+      "lat": 51.5074,
+      "lon": -0.1278
+    },
+    "open_to_work": false,
+    "remote_preference": "remote",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.6183502194137123,
+    "profile_completeness": 0.901848514562126,
+    "connections": 1426,
+    "recommendations_received": 8
+  },
+  {
+    "member_id": "M0030",
+    "name": "Professional 31",
+    "current_title": "Staff Engineer",
+    "past_titles": [
+      "Engineering Team Lead",
+      "Senior Full Stack Developer",
+      "Lead Software Engineer"
+    ],
+    "skills": [
+      "Java",
+      "NoSQL",
+      "Node.js",
+      "Scrum",
+      "React",
+      "Angular",
+      "Communication",
+      "JavaScript",
+      "Python",
+      "SQL",
+      "Problem Solving",
+      "TypeScript",
+      "Vue.js",
+      "Team Collaboration",
+      "Django"
+    ],
+    "seniority": "Principal",
+    "experience_years": 18,
+    "education": "Master",
+    "university": "UC Berkeley",
+    "certifications": [
+      "Scrum Master",
+      "PMP",
+      "Certified Kubernetes Administrator"
+    ],
+    "bio": "Experienced Staff Engineer with 18 years in Biotech, Manufacturing. Specialized in Java, NoSQL, Node.js. Certified in Scrum Master.",
+    "industries": [
+      "Biotech",
+      "Manufacturing",
+      "Media & Entertainment"
+    ],
+    "preferred_industries": [
+      "Education Technology",
+      "SaaS",
+      "Consulting",
+      "Cybersecurity"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": false,
+    "remote_preference": "remote",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.883585158307425,
+    "profile_completeness": 0.8846956642153468,
+    "connections": 1973,
+    "recommendations_received": 8
+  },
+  {
+    "member_id": "M0031",
+    "name": "Professional 32",
+    "current_title": "Junior Frontend Developer",
+    "past_titles": [],
+    "skills": [
+      "Tailwind",
+      "Confluence",
+      "Vue.js",
+      "HTML5",
+      "Java",
+      "Webpack",
+      "Next.js",
+      "Python",
+      "Git",
+      "React",
+      "Redux"
+    ],
+    "seniority": "Entry",
+    "experience_years": 2,
+    "education": "Bootcamp",
+    "university": null,
+    "certifications": [],
+    "bio": "Experienced Junior Frontend Developer with 2 years in Healthcare. Specialized in Tailwind, Confluence, Vue.js. ",
+    "industries": [
+      "Healthcare"
+    ],
+    "preferred_industries": [
+      "Consulting",
+      "Cybersecurity",
+      "SaaS",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": true,
+    "remote_preference": "remote",
+    "salary_min": 78000,
+    "salary_max": 117000,
+    "engagement_score": 0.8507562133182316,
+    "profile_completeness": 0.7730706691492071,
+    "connections": 307,
+    "recommendations_received": 18
+  },
+  {
+    "member_id": "M0032",
+    "name": "Professional 33",
+    "current_title": "DevOps Engineer",
+    "past_titles": [
+      "Technical Support Engineer"
+    ],
+    "skills": [
+      "Terraform",
+      "CI/CD",
+      "GitLab CI",
+      "AWS",
+      "Ansible",
+      "Serverless",
+      "Python",
+      "GCP",
+      "GitHub Actions",
+      "CloudFormation",
+      "Jenkins",
+      "Puppet",
+      "Java"
+    ],
+    "seniority": "Mid",
+    "experience_years": 2,
+    "education": "Bachelor",
+    "university": "UC Berkeley",
+    "certifications": [],
+    "bio": "Experienced DevOps Engineer with 2 years in Technology. Specialized in Terraform, CI/CD, GitLab CI. ",
+    "industries": [
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Manufacturing",
+      "Telecommunications",
+      "Media & Entertainment"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": true,
+    "remote_preference": "hybrid",
+    "salary_min": 117000,
+    "salary_max": 169000,
+    "engagement_score": 0.4857572558274813,
+    "profile_completeness": 0.738027563113834,
+    "connections": 912,
+    "recommendations_received": 16
+  },
+  {
+    "member_id": "M0033",
+    "name": "Professional 34",
+    "current_title": "Junior Software Engineer",
+    "past_titles": [],
+    "skills": [
+      "Node.js",
+      "Vue.js",
+      "Django",
+      "Java",
+      "TypeScript",
+      "React",
+      "NoSQL",
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Angular"
+    ],
+    "seniority": "Entry",
+    "experience_years": 2,
+    "education": "Bachelor",
+    "university": "Stanford University",
+    "certifications": [],
+    "bio": "Experienced Junior Software Engineer with 2 years in Cloud Computing. Specialized in Node.js, Vue.js, Django. ",
+    "industries": [
+      "Cloud Computing"
+    ],
+    "preferred_industries": [
+      "Gaming",
+      "Cybersecurity",
+      "Financial Services"
+    ],
+    "location": {
+      "city": "Sydney",
+      "country": "Australia",
+      "lat": -33.8688,
+      "lon": 151.2093
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 60000,
+    "salary_max": 90000,
+    "engagement_score": 0.35144350103651534,
+    "profile_completeness": 0.7242371432232375,
+    "connections": 1295,
+    "recommendations_received": 4
+  },
+  {
+    "member_id": "M0034",
+    "name": "Professional 35",
+    "current_title": "Junior Frontend Developer",
+    "past_titles": [],
+    "skills": [
+      "CSS3",
+      "Redux",
+      "Next.js",
+      "Angular",
+      "Tailwind",
+      "Git",
+      "Confluence",
+      "Python",
+      "HTML5",
+      "JIRA",
+      "Java",
+      "Vue.js",
+      "React"
+    ],
+    "seniority": "Entry",
+    "experience_years": 0,
+    "education": "Master",
+    "university": "Imperial College London",
+    "certifications": [],
+    "bio": "Experienced Junior Frontend Developer with 0 years in Cybersecurity. Specialized in CSS3, Redux, Next.js. ",
+    "industries": [
+      "Cybersecurity"
+    ],
+    "preferred_industries": [
+      "Biotech",
+      "Consulting",
+      "Fintech"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 60000,
+    "salary_max": 90000,
+    "engagement_score": 0.5987348043826706,
+    "profile_completeness": 0.8995323589180927,
+    "connections": 816,
+    "recommendations_received": 4
+  },
+  {
+    "member_id": "M0035",
+    "name": "Professional 36",
+    "current_title": "Engineering Manager",
+    "past_titles": [
+      "Lead Data Scientist",
+      "Distinguished Engineer",
+      "Engineering Team Lead"
+    ],
+    "skills": [
+      "Team Collaboration",
+      "JavaScript",
+      "Django",
+      "Python",
+      "NoSQL",
+      "Vue.js",
+      "Node.js",
+      "SQL",
+      "TypeScript",
+      "Project Management",
+      "React",
+      "Java",
+      "Angular"
+    ],
+    "seniority": "Director",
+    "experience_years": 22,
+    "education": "Master",
+    "university": "Harvard",
+    "certifications": [
+      "Scrum Master"
+    ],
+    "bio": "Experienced Engineering Manager with 22 years in Fintech, Financial Services. Specialized in Team Collaboration, JavaScript, Django. Certified in Scrum Master.",
+    "industries": [
+      "Fintech",
+      "Financial Services",
+      "Telecommunications"
+    ],
+    "preferred_industries": [
+      "Manufacturing",
+      "Gaming",
+      "Financial Services"
+    ],
+    "location": {
+      "city": "Toronto",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.8917613930209416,
+    "profile_completeness": 0.8102683151846051,
+    "connections": 1611,
+    "recommendations_received": 8
+  },
+  {
+    "member_id": "M0036",
+    "name": "Professional 37",
+    "current_title": "Distinguished Engineer",
+    "past_titles": [
+      "Lead QA Engineer",
+      "Principal Engineer",
+      "Lead Software Engineer"
+    ],
+    "skills": [
+      "Vue.js",
+      "Project Management",
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Angular",
+      "NoSQL",
+      "Java",
+      "Node.js",
+      "React",
+      "Django",
+      "TypeScript",
+      "Problem Solving"
+    ],
+    "seniority": "Principal",
+    "experience_years": 15,
+    "education": "PhD",
+    "university": "University of Toronto",
+    "certifications": [
+      "PMP",
+      "AWS Certified Solutions Architect",
+      "Scrum Master"
+    ],
+    "bio": "Experienced Distinguished Engineer with 15 years in Media & Entertainment, Cloud Computing. Specialized in Vue.js, Project Management, Python. Certified in PMP.",
+    "industries": [
+      "Media & Entertainment",
+      "Cloud Computing",
+      "Education Technology"
+    ],
+    "preferred_industries": [
+      "Media & Entertainment",
+      "Biotech"
+    ],
+    "location": {
+      "city": "Seattle",
+      "country": "USA",
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "open_to_work": false,
+    "remote_preference": "remote",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.771778097429179,
+    "profile_completeness": 0.7816308530638656,
+    "connections": 1405,
+    "recommendations_received": 13
+  },
+  {
+    "member_id": "M0037",
+    "name": "Professional 38",
+    "current_title": "Engineering Team Lead",
+    "past_titles": [
+      "Senior DevOps Engineer",
+      "Backend Developer",
+      "Senior Data Scientist"
+    ],
+    "skills": [
+      "NoSQL",
+      "SQL",
+      "Node.js",
+      "Django",
+      "React",
+      "Python",
+      "TypeScript",
+      "Agile",
+      "Leadership",
+      "Problem Solving",
+      "Vue.js",
+      "Angular",
+      "Java",
+      "JavaScript"
+    ],
+    "seniority": "Lead",
+    "experience_years": 15,
+    "education": "Bachelor",
+    "university": "Cornell",
+    "certifications": [],
+    "bio": "Experienced Engineering Team Lead with 15 years in Retail, Education Technology. Specialized in NoSQL, SQL, Node.js. ",
+    "industries": [
+      "Retail",
+      "Education Technology",
+      "Media & Entertainment"
+    ],
+    "preferred_industries": [
+      "Gaming",
+      "Healthcare",
+      "SaaS"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "country": "India",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.6501836425893492,
+    "profile_completeness": 0.9500062607259634,
+    "connections": 1701,
+    "recommendations_received": 11
+  },
+  {
+    "member_id": "M0038",
+    "name": "Professional 39",
+    "current_title": "Junior Software Engineer",
+    "past_titles": [],
+    "skills": [
+      "Python",
+      "Node.js",
+      "Java",
+      "Vue.js",
+      "React",
+      "TypeScript",
+      "Angular",
+      "SQL",
+      "JavaScript",
+      "Django",
+      "NoSQL"
+    ],
+    "seniority": "Entry",
+    "experience_years": 1,
+    "education": "Bootcamp",
+    "university": null,
+    "certifications": [],
+    "bio": "Experienced Junior Software Engineer with 1 years in Technology. Specialized in Python, Node.js, Java. ",
+    "industries": [
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Media & Entertainment",
+      "Biotech",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 78000,
+    "salary_max": 117000,
+    "engagement_score": 0.3616909169085193,
+    "profile_completeness": 0.9533453079444091,
+    "connections": 548,
+    "recommendations_received": 13
+  },
+  {
+    "member_id": "M0039",
+    "name": "Professional 40",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Principal Engineer",
+      "Senior Software Engineer",
+      "Engineering Team Lead",
+      "Technical Lead"
+    ],
+    "skills": [
+      "Java",
+      "Django",
+      "Leadership",
+      "TypeScript",
+      "Vue.js",
+      "NoSQL",
+      "Node.js",
+      "Angular",
+      "Scrum",
+      "React",
+      "Python",
+      "JavaScript",
+      "SQL"
+    ],
+    "seniority": "Principal",
+    "experience_years": 18,
+    "education": "Master",
+    "university": "IIT Delhi",
+    "certifications": [
+      "Data Science Certification"
+    ],
+    "bio": "Experienced Principal Engineer with 18 years in Education Technology, Biotech. Specialized in Java, Django, Leadership. Certified in Data Science Certification.",
+    "industries": [
+      "Education Technology",
+      "Biotech",
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "Manufacturing",
+      "Biotech",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Berlin",
+      "country": "Germany",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.7767934348203835,
+    "profile_completeness": 0.9646144469778801,
+    "connections": 1366,
+    "recommendations_received": 20
+  },
+  {
+    "member_id": "M0040",
+    "name": "Professional 41",
+    "current_title": "Staff Engineer",
+    "past_titles": [
+      "Senior Full Stack Developer",
+      "Lead Data Scientist",
+      "Lead QA Engineer"
+    ],
+    "skills": [
+      "Python",
+      "Vue.js",
+      "Django",
+      "Java",
+      "React",
+      "Node.js",
+      "Project Management",
+      "Team Collaboration",
+      "Angular",
+      "JavaScript",
+      "SQL",
+      "Problem Solving",
+      "TypeScript",
+      "NoSQL"
+    ],
+    "seniority": "Principal",
+    "experience_years": 17,
+    "education": "Master",
+    "university": "NUS",
+    "certifications": [
+      "Azure Administrator"
+    ],
+    "bio": "Experienced Staff Engineer with 17 years in Financial Services, Manufacturing. Specialized in Python, Vue.js, Django. Certified in Azure Administrator.",
+    "industries": [
+      "Financial Services",
+      "Manufacturing",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "Retail",
+      "Healthcare",
+      "Technology"
+    ],
+    "location": {
+      "city": "Austin",
+      "country": "USA",
+      "lat": 30.2672,
+      "lon": -97.7431
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.3724513140892741,
+    "profile_completeness": 0.9697380501867321,
+    "connections": 753,
+    "recommendations_received": 2
+  },
+  {
+    "member_id": "M0041",
+    "name": "Professional 42",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Senior Full Stack Developer",
+      "Lead QA Engineer",
+      "Technical Lead"
+    ],
+    "skills": [
+      "Team Collaboration",
+      "Vue.js",
+      "NoSQL",
+      "SQL",
+      "Python",
+      "Agile",
+      "Java",
+      "JavaScript",
+      "Problem Solving",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Angular",
+      "Django"
+    ],
+    "seniority": "Principal",
+    "experience_years": 14,
+    "education": "Master",
+    "university": "IIT Delhi",
+    "certifications": [],
+    "bio": "Experienced Principal Engineer with 14 years in Education Technology, SaaS. Specialized in Team Collaboration, Vue.js, NoSQL. ",
+    "industries": [
+      "Education Technology",
+      "SaaS",
+      "Media & Entertainment"
+    ],
+    "preferred_industries": [
+      "Biotech",
+      "Healthcare",
+      "Telecommunications",
+      "Fintech"
+    ],
+    "location": {
+      "city": "Singapore",
+      "country": "Singapore",
+      "lat": 1.3521,
+      "lon": 103.8198
+    },
+    "open_to_work": false,
+    "remote_preference": "remote",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.5167073211911726,
+    "profile_completeness": 0.81300379181689,
+    "connections": 1671,
+    "recommendations_received": 10
+  },
+  {
+    "member_id": "M0042",
+    "name": "Professional 43",
+    "current_title": "Product Designer",
+    "past_titles": [
+      "Technical Support Engineer",
+      "Junior Frontend Developer"
+    ],
+    "skills": [
+      "Vue.js",
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "Django",
+      "Node.js",
+      "Java",
+      "SQL",
+      "Python",
+      "Angular"
+    ],
+    "seniority": "Mid",
+    "experience_years": 2,
+    "education": "PhD",
+    "university": "Cornell",
+    "certifications": [],
+    "bio": "Experienced Product Designer with 2 years in E-commerce. Specialized in Vue.js, React, JavaScript. ",
+    "industries": [
+      "E-commerce"
+    ],
+    "preferred_industries": [
+      "Financial Services",
+      "Cybersecurity",
+      "Media & Entertainment",
+      "Biotech"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": true,
+    "remote_preference": "hybrid",
+    "salary_min": 117000,
+    "salary_max": 169000,
+    "engagement_score": 0.7180725087501398,
+    "profile_completeness": 0.7462758283963364,
+    "connections": 420,
+    "recommendations_received": 19
+  },
+  {
+    "member_id": "M0043",
+    "name": "Professional 44",
+    "current_title": "Software Engineer",
+    "past_titles": [
+      "Junior Frontend Developer",
+      "Associate Data Analyst"
+    ],
+    "skills": [
+      "SQL",
+      "React",
+      "Node.js",
+      "TypeScript",
+      "NoSQL",
+      "Java",
+      "JavaScript",
+      "Django",
+      "Python",
+      "Vue.js",
+      "Angular"
+    ],
+    "seniority": "Mid",
+    "experience_years": 5,
+    "education": "PhD",
+    "university": "Cornell",
+    "certifications": [],
+    "bio": "Experienced Software Engineer with 5 years in Biotech, Retail. Specialized in SQL, React, Node.js. ",
+    "industries": [
+      "Biotech",
+      "Retail"
+    ],
+    "preferred_industries": [
+      "Gaming",
+      "Healthcare",
+      "Cloud Computing",
+      "E-commerce"
+    ],
+    "location": {
+      "city": "Austin",
+      "country": "USA",
+      "lat": 30.2672,
+      "lon": -97.7431
+    },
+    "open_to_work": true,
+    "remote_preference": "hybrid",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.911101344041543,
+    "profile_completeness": 0.7156539409783014,
+    "connections": 1034,
+    "recommendations_received": 11
+  },
+  {
+    "member_id": "M0044",
+    "name": "Professional 45",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Lead Data Scientist",
+      "Technical Lead",
+      "Principal Engineer",
+      "Engineering Team Lead"
+    ],
+    "skills": [
+      "Team Collaboration",
+      "Vue.js",
+      "Python",
+      "Angular",
+      "Agile",
+      "Communication",
+      "Django",
+      "Leadership",
+      "Java",
+      "TypeScript",
+      "NoSQL",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "seniority": "Principal",
+    "experience_years": 13,
+    "education": "Master",
+    "university": "Georgia Tech",
+    "certifications": [],
+    "bio": "Experienced Principal Engineer with 13 years in Cybersecurity, Biotech. Specialized in Team Collaboration, Vue.js, Python. ",
+    "industries": [
+      "Cybersecurity",
+      "Biotech",
+      "Healthcare"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "Fintech",
+      "Gaming"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.8311888083359249,
+    "profile_completeness": 0.8407330381466481,
+    "connections": 1310,
+    "recommendations_received": 0
+  },
+  {
+    "member_id": "M0045",
+    "name": "Professional 46",
+    "current_title": "Junior Frontend Developer",
+    "past_titles": [],
+    "skills": [
+      "Confluence",
+      "React",
+      "Next.js",
+      "Redux",
+      "Git",
+      "CSS3",
+      "Java",
+      "Webpack",
+      "JIRA",
+      "Tailwind",
+      "HTML5"
+    ],
+    "seniority": "Entry",
+    "experience_years": 0,
+    "education": "Bachelor",
+    "university": "Carnegie Mellon",
+    "certifications": [],
+    "bio": "Experienced Junior Frontend Developer with 0 years in Gaming. Specialized in Confluence, React, Next.js. ",
+    "industries": [
+      "Gaming"
+    ],
+    "preferred_industries": [
+      "SaaS",
+      "Financial Services",
+      "Cloud Computing",
+      "Manufacturing"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": true,
+    "remote_preference": "remote",
+    "salary_min": 78000,
+    "salary_max": 117000,
+    "engagement_score": 0.7423684594091997,
+    "profile_completeness": 0.8725142372591901,
+    "connections": 1521,
+    "recommendations_received": 4
+  },
+  {
+    "member_id": "M0046",
+    "name": "Professional 47",
+    "current_title": "Senior Software Engineer",
+    "past_titles": [
+      "Backend Developer",
+      "QA Engineer",
+      "Junior Software Engineer"
+    ],
+    "skills": [
+      "Django",
+      "Vue.js",
+      "Java",
+      "Team Collaboration",
+      "SQL",
+      "Python",
+      "TypeScript",
+      "Angular",
+      "Node.js",
+      "Project Management",
+      "NoSQL",
+      "JavaScript",
+      "React"
+    ],
+    "seniority": "Senior",
+    "experience_years": 8,
+    "education": "Bachelor",
+    "university": "University of Toronto",
+    "certifications": [
+      "Data Science Certification"
+    ],
+    "bio": "Experienced Senior Software Engineer with 8 years in Manufacturing, Fintech. Specialized in Django, Vue.js, Java. Certified in Data Science Certification.",
+    "industries": [
+      "Manufacturing",
+      "Fintech"
+    ],
+    "preferred_industries": [
+      "Cybersecurity",
+      "Healthcare",
+      "Technology",
+      "Media & Entertainment"
+    ],
+    "location": {
+      "city": "Singapore",
+      "country": "Singapore",
+      "lat": 1.3521,
+      "lon": 103.8198
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.8694562058892616,
+    "profile_completeness": 0.7525267381155125,
+    "connections": 1645,
+    "recommendations_received": 14
+  },
+  {
+    "member_id": "M0047",
+    "name": "Professional 48",
+    "current_title": "Senior Engineering Manager",
+    "past_titles": [
+      "Lead Data Scientist",
+      "Staff Engineer",
+      "Lead Software Engineer"
+    ],
+    "skills": [
+      "Vue.js",
+      "React",
+      "Django",
+      "Angular",
+      "Communication",
+      "Node.js",
+      "Leadership",
+      "Python",
+      "Team Collaboration",
+      "Java",
+      "JavaScript",
+      "SQL",
+      "NoSQL",
+      "TypeScript"
+    ],
+    "seniority": "Director",
+    "experience_years": 22,
+    "education": "Master",
+    "university": "Cornell",
+    "certifications": [
+      "Azure Administrator",
+      "Google Cloud Professional"
+    ],
+    "bio": "Experienced Senior Engineering Manager with 22 years in Fintech, Consulting. Specialized in Vue.js, React, Django. Certified in Azure Administrator.",
+    "industries": [
+      "Fintech",
+      "Consulting",
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "Media & Entertainment",
+      "Biotech"
+    ],
+    "location": {
+      "city": "Toronto",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.8608036611812415,
+    "profile_completeness": 0.9181243973027907,
+    "connections": 211,
+    "recommendations_received": 13
+  },
+  {
+    "member_id": "M0048",
+    "name": "Professional 49",
+    "current_title": "Staff Engineer",
+    "past_titles": [
+      "Lead Data Scientist",
+      "Lead QA Engineer",
+      "Senior Software Engineer",
+      "Senior Full Stack Developer"
+    ],
+    "skills": [
+      "Angular",
+      "JavaScript",
+      "Problem Solving",
+      "Node.js",
+      "Vue.js",
+      "NoSQL",
+      "Python",
+      "SQL",
+      "Agile",
+      "React",
+      "TypeScript",
+      "Java",
+      "Django",
+      "Scrum"
+    ],
+    "seniority": "Principal",
+    "experience_years": 14,
+    "education": "Master",
+    "university": "Imperial College London",
+    "certifications": [
+      "AWS Certified Solutions Architect"
+    ],
+    "bio": "Experienced Staff Engineer with 14 years in Fintech, Retail. Specialized in Angular, JavaScript, Problem Solving. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Fintech",
+      "Retail",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "SaaS",
+      "Technology"
+    ],
+    "location": {
+      "city": "Sydney",
+      "country": "Australia",
+      "lat": -33.8688,
+      "lon": 151.2093
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.34706335414347617,
+    "profile_completeness": 0.9335546120520596,
+    "connections": 800,
+    "recommendations_received": 11
+  },
+  {
+    "member_id": "M0049",
+    "name": "Professional 50",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Product Designer",
+      "Frontend Developer"
+    ],
+    "skills": [
+      "JavaScript",
+      "Django",
+      "Vue.js",
+      "Angular",
+      "Problem Solving",
+      "React",
+      "TypeScript",
+      "Python",
+      "NoSQL",
+      "Java",
+      "Node.js",
+      "Leadership",
+      "Agile",
+      "SQL"
+    ],
+    "seniority": "Lead",
+    "experience_years": 8,
+    "education": "Master",
+    "university": "Georgia Tech",
+    "certifications": [
+      "Scrum Master",
+      "Certified Kubernetes Administrator"
+    ],
+    "bio": "Experienced Principal Engineer with 8 years in SaaS, E-commerce. Specialized in JavaScript, Django, Vue.js. Certified in Scrum Master.",
+    "industries": [
+      "SaaS",
+      "E-commerce"
+    ],
+    "preferred_industries": [
+      "E-commerce",
+      "Healthcare"
+    ],
+    "location": {
+      "city": "Toronto",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.4208594547888287,
+    "profile_completeness": 0.9140109683091443,
+    "connections": 229,
+    "recommendations_received": 10
+  },
+  {
+    "member_id": "M0050",
+    "name": "Professional 51",
+    "current_title": "Engineering Manager",
+    "past_titles": [
+      "Distinguished Engineer",
+      "Principal Engineer",
+      "Technical Lead",
+      "Lead Data Scientist",
+      "Principal Engineer"
+    ],
+    "skills": [
+      "Communication",
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "Vue.js",
+      "Django",
+      "Scrum",
+      "React",
+      "Java",
+      "SQL",
+      "Angular",
+      "NoSQL",
+      "Leadership"
+    ],
+    "seniority": "Director",
+    "experience_years": 20,
+    "education": "Master",
+    "university": "ETH Zurich",
+    "certifications": [
+      "Google Cloud Professional"
+    ],
+    "bio": "Experienced Engineering Manager with 20 years in Gaming, Biotech. Specialized in Communication, JavaScript, TypeScript. Certified in Google Cloud Professional.",
+    "industries": [
+      "Gaming",
+      "Biotech",
+      "Consulting"
+    ],
+    "preferred_industries": [
+      "Healthcare",
+      "Manufacturing",
+      "SaaS"
+    ],
+    "location": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lon": 139.6503
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.38983422752150965,
+    "profile_completeness": 0.9487161184406196,
+    "connections": 1179,
+    "recommendations_received": 20
+  },
+  {
+    "member_id": "M0051",
+    "name": "Professional 52",
+    "current_title": "Principal Data Scientist",
+    "past_titles": [
+      "Senior DevOps Engineer",
+      "Lead Software Engineer",
+      "Lead Data Scientist",
+      "Principal Engineer"
+    ],
+    "skills": [
+      "MLOps",
+      "Scikit-learn",
+      "Data Analysis",
+      "Jupyter",
+      "Computer Vision",
+      "JavaScript",
+      "NLP",
+      "PyTorch",
+      "Communication",
+      "SQL",
+      "Deep Learning",
+      "Tableau",
+      "Pandas",
+      "Statistics",
+      "R",
+      "Java",
+      "Power BI",
+      "TensorFlow"
+    ],
+    "seniority": "Principal",
+    "experience_years": 14,
+    "education": "Master",
+    "university": "IIT Delhi",
+    "certifications": [
+      "Azure Administrator",
+      "PMP",
+      "AWS Certified Solutions Architect"
+    ],
+    "bio": "Experienced Principal Data Scientist with 14 years in Education Technology, Healthcare. Specialized in MLOps, Scikit-learn, Data Analysis. Certified in Azure Administrator.",
+    "industries": [
+      "Education Technology",
+      "Healthcare",
+      "Cybersecurity"
+    ],
+    "preferred_industries": [
+      "Healthcare",
+      "Technology"
+    ],
+    "location": {
+      "city": "London",
+      "country": "UK",
+      "lat": 51.5074,
+      "lon": -0.1278
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.7557909842399199,
+    "profile_completeness": 0.9300877002748933,
+    "connections": 903,
+    "recommendations_received": 19
+  },
+  {
+    "member_id": "M0052",
+    "name": "Professional 53",
+    "current_title": "VP of Engineering",
+    "past_titles": [
+      "Distinguished Engineer",
+      "Principal Engineer",
+      "Principal Engineer",
+      "Technical Lead",
+      "Engineering Team Lead"
+    ],
+    "skills": [
+      "React",
+      "Node.js",
+      "Java",
+      "Python",
+      "JavaScript",
+      "Team Collaboration",
+      "TypeScript",
+      "Angular",
+      "Vue.js",
+      "NoSQL",
+      "Project Management",
+      "SQL",
+      "Django"
+    ],
+    "seniority": "Director",
+    "experience_years": 15,
+    "education": "Master",
+    "university": "University of Toronto",
+    "certifications": [
+      "PMP",
+      "AWS Certified Solutions Architect",
+      "Azure Administrator"
+    ],
+    "bio": "Experienced VP of Engineering with 15 years in Fintech, Consulting. Specialized in React, Node.js, Java. Certified in PMP.",
+    "industries": [
+      "Fintech",
+      "Consulting",
+      "Healthcare"
+    ],
+    "preferred_industries": [
+      "SaaS",
+      "Financial Services"
+    ],
+    "location": {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0853,
+      "lon": 34.7818
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.6147172083969653,
+    "profile_completeness": 0.742263290502455,
+    "connections": 153,
+    "recommendations_received": 9
+  },
+  {
+    "member_id": "M0053",
+    "name": "Professional 54",
+    "current_title": "Lead Data Scientist",
+    "past_titles": [
+      "Software Engineer",
+      "DevOps Engineer"
+    ],
+    "skills": [
+      "Pandas",
+      "NumPy",
+      "Computer Vision",
+      "Project Management",
+      "Python",
+      "JavaScript",
+      "Statistics",
+      "Jupyter",
+      "Agile",
+      "Scikit-learn",
+      "Machine Learning",
+      "Communication",
+      "TensorFlow",
+      "NoSQL",
+      "Data Analysis",
+      "Deep Learning",
+      "Problem Solving",
+      "NLP",
+      "SQL",
+      "R",
+      "MLOps",
+      "Power BI"
+    ],
+    "seniority": "Lead",
+    "experience_years": 14,
+    "education": "Bachelor",
+    "university": "Harvard",
+    "certifications": [],
+    "bio": "Experienced Lead Data Scientist with 14 years in Fintech, Biotech. Specialized in Pandas, NumPy, Computer Vision. ",
+    "industries": [
+      "Fintech",
+      "Biotech",
+      "Consulting"
+    ],
+    "preferred_industries": [
+      "Financial Services",
+      "Telecommunications",
+      "Retail"
+    ],
+    "location": {
+      "city": "Seattle",
+      "country": "USA",
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.6872560486348062,
+    "profile_completeness": 0.7220595249228525,
+    "connections": 1082,
+    "recommendations_received": 14
+  },
+  {
+    "member_id": "M0054",
+    "name": "Professional 55",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Lead Data Scientist",
+      "Senior Data Scientist",
+      "Senior Software Engineer"
+    ],
+    "skills": [
+      "SQL",
+      "Django",
+      "Angular",
+      "Problem Solving",
+      "Python",
+      "Communication",
+      "NoSQL",
+      "Java",
+      "Vue.js",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Scrum",
+      "Node.js"
+    ],
+    "seniority": "Principal",
+    "experience_years": 16,
+    "education": "Master",
+    "university": "UC Berkeley",
+    "certifications": [],
+    "bio": "Experienced Principal Engineer with 16 years in Cybersecurity, SaaS. Specialized in SQL, Django, Angular. ",
+    "industries": [
+      "Cybersecurity",
+      "SaaS",
+      "Telecommunications"
+    ],
+    "preferred_industries": [
+      "Telecommunications",
+      "Cloud Computing",
+      "Media & Entertainment"
+    ],
+    "location": {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3676,
+      "lon": 4.9041
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.7961178645048065,
+    "profile_completeness": 0.789937169421224,
+    "connections": 1720,
+    "recommendations_received": 0
+  },
+  {
+    "member_id": "M0055",
+    "name": "Professional 56",
+    "current_title": "Senior Software Engineer",
+    "past_titles": [
+      "QA Engineer",
+      "DevOps Engineer",
+      "Software Engineer"
+    ],
+    "skills": [
+      "SQL",
+      "Node.js",
+      "JavaScript",
+      "Django",
+      "NoSQL",
+      "Communication",
+      "Angular",
+      "Problem Solving",
+      "Agile",
+      "Vue.js",
+      "Java",
+      "Python"
+    ],
+    "seniority": "Senior",
+    "experience_years": 7,
+    "education": "Bachelor",
+    "university": "MIT",
+    "certifications": [],
+    "bio": "Experienced Senior Software Engineer with 7 years in Consulting, Technology. Specialized in SQL, Node.js, JavaScript. ",
+    "industries": [
+      "Consulting",
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Education Technology",
+      "Consulting",
+      "Fintech"
+    ],
+    "location": {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3676,
+      "lon": 4.9041
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.6512736532276913,
+    "profile_completeness": 0.8834434179675302,
+    "connections": 1015,
+    "recommendations_received": 1
+  },
+  {
+    "member_id": "M0056",
+    "name": "Professional 57",
+    "current_title": "CTO",
+    "past_titles": [
+      "Distinguished Engineer",
+      "Principal Engineer",
+      "Staff Engineer"
+    ],
+    "skills": [
+      "Node.js",
+      "Django",
+      "Vue.js",
+      "Agile",
+      "Scrum",
+      "React",
+      "Problem Solving",
+      "Java",
+      "Angular",
+      "JavaScript",
+      "NoSQL",
+      "Python",
+      "SQL",
+      "TypeScript"
+    ],
+    "seniority": "Director",
+    "experience_years": 17,
+    "education": "Master",
+    "university": "Georgia Tech",
+    "certifications": [],
+    "bio": "Experienced CTO with 17 years in Cloud Computing, Media & Entertainment. Specialized in Node.js, Django, Vue.js. ",
+    "industries": [
+      "Cloud Computing",
+      "Media & Entertainment",
+      "Manufacturing"
+    ],
+    "preferred_industries": [
+      "Retail",
+      "Education Technology",
+      "Financial Services",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lon": 139.6503
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.9270323230781583,
+    "profile_completeness": 0.8183597366922589,
+    "connections": 756,
+    "recommendations_received": 4
+  },
+  {
+    "member_id": "M0057",
+    "name": "Professional 58",
+    "current_title": "Senior Full Stack Developer",
+    "past_titles": [
+      "Product Designer",
+      "Associate Data Analyst"
+    ],
+    "skills": [
+      "Agile",
+      "Django",
+      "React",
+      "Communication",
+      "Project Management",
+      "JavaScript",
+      "Java",
+      "TypeScript",
+      "Problem Solving",
+      "Python",
+      "NoSQL",
+      "Angular",
+      "SQL",
+      "Vue.js",
+      "Node.js"
+    ],
+    "seniority": "Senior",
+    "experience_years": 5,
+    "education": "Master",
+    "university": "University of Toronto",
+    "certifications": [
+      "AWS Certified Solutions Architect"
+    ],
+    "bio": "Experienced Senior Full Stack Developer with 5 years in Cloud Computing, Financial Services. Specialized in Agile, Django, React. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Cloud Computing",
+      "Financial Services"
+    ],
+    "preferred_industries": [
+      "Media & Entertainment",
+      "Consulting",
+      "Cybersecurity",
+      "Manufacturing"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 169000,
+    "salary_max": 234000,
+    "engagement_score": 0.8291377415861176,
+    "profile_completeness": 0.7861735112693183,
+    "connections": 634,
+    "recommendations_received": 20
+  },
+  {
+    "member_id": "M0058",
+    "name": "Professional 59",
+    "current_title": "Technical Support Engineer",
+    "past_titles": [],
+    "skills": [
+      "Django",
+      "Python",
+      "JavaScript",
+      "Angular",
+      "Node.js",
+      "Java",
+      "SQL",
+      "TypeScript",
+      "Vue.js",
+      "React",
+      "NoSQL"
+    ],
+    "seniority": "Entry",
+    "experience_years": 0,
+    "education": "Bachelor",
+    "university": "Stanford University",
+    "certifications": [],
+    "bio": "Experienced Technical Support Engineer with 0 years in Telecommunications. Specialized in Django, Python, JavaScript. ",
+    "industries": [
+      "Telecommunications"
+    ],
+    "preferred_industries": [
+      "E-commerce",
+      "SaaS",
+      "Media & Entertainment",
+      "Education Technology"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 60000,
+    "salary_max": 90000,
+    "engagement_score": 0.9224819746389414,
+    "profile_completeness": 0.7402599838027203,
+    "connections": 1082,
+    "recommendations_received": 14
+  },
+  {
+    "member_id": "M0059",
+    "name": "Professional 60",
+    "current_title": "Senior Software Engineer",
+    "past_titles": [
+      "Frontend Developer",
+      "Associate Data Analyst",
+      "DevOps Engineer"
+    ],
+    "skills": [
+      "NoSQL",
+      "Leadership",
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "Angular",
+      "Scrum",
+      "Vue.js",
+      "Python",
+      "Problem Solving",
+      "Django",
+      "Java",
+      "React",
+      "Node.js",
+      "Communication"
+    ],
+    "seniority": "Senior",
+    "experience_years": 6,
+    "education": "Bachelor",
+    "university": "Stanford University",
+    "certifications": [],
+    "bio": "Experienced Senior Software Engineer with 6 years in Retail, Consulting. Specialized in NoSQL, Leadership, TypeScript. ",
+    "industries": [
+      "Retail",
+      "Consulting"
+    ],
+    "preferred_industries": [
+      "Cybersecurity",
+      "Education Technology",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": true,
+    "remote_preference": "remote",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.4830872055707749,
+    "profile_completeness": 0.8078656271683468,
+    "connections": 533,
+    "recommendations_received": 1
+  },
+  {
+    "member_id": "M0060",
+    "name": "Professional 61",
+    "current_title": "VP of Engineering",
+    "past_titles": [
+      "Technical Lead",
+      "Principal Data Scientist",
+      "Principal Engineer",
+      "Principal Engineer"
+    ],
+    "skills": [
+      "SQL",
+      "TypeScript",
+      "Leadership",
+      "JavaScript",
+      "Node.js",
+      "Team Collaboration",
+      "NoSQL",
+      "Vue.js",
+      "Problem Solving",
+      "Django",
+      "React",
+      "Angular",
+      "Project Management",
+      "Python",
+      "Java"
+    ],
+    "seniority": "Director",
+    "experience_years": 16,
+    "education": "Master",
+    "university": "Cornell",
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "PMP"
+    ],
+    "bio": "Experienced VP of Engineering with 16 years in Healthcare, Retail. Specialized in SQL, TypeScript, Leadership. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Healthcare",
+      "Retail",
+      "Manufacturing"
+    ],
+    "preferred_industries": [
+      "Financial Services",
+      "Gaming"
+    ],
+    "location": {
+      "city": "Sydney",
+      "country": "Australia",
+      "lat": -33.8688,
+      "lon": 151.2093
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.7008911719595052,
+    "profile_completeness": 0.7449557144147243,
+    "connections": 721,
+    "recommendations_received": 16
+  },
+  {
+    "member_id": "M0061",
+    "name": "Professional 62",
+    "current_title": "Lead Data Scientist",
+    "past_titles": [
+      "DevOps Engineer",
+      "Frontend Developer",
+      "Senior Data Scientist",
+      "Product Designer"
+    ],
+    "skills": [
+      "R",
+      "Pandas",
+      "Power BI",
+      "Java",
+      "Tableau",
+      "Agile",
+      "Computer Vision",
+      "Python",
+      "PyTorch",
+      "Deep Learning",
+      "NumPy",
+      "Data Analysis",
+      "Machine Learning",
+      "Jupyter",
+      "SQL",
+      "Statistics",
+      "MLOps",
+      "JavaScript",
+      "Scikit-learn",
+      "Communication",
+      "NoSQL",
+      "NLP"
+    ],
+    "seniority": "Lead",
+    "experience_years": 9,
+    "education": "Master",
+    "university": "Imperial College London",
+    "certifications": [],
+    "bio": "Experienced Lead Data Scientist with 9 years in Media & Entertainment, Biotech. Specialized in R, Pandas, Power BI. ",
+    "industries": [
+      "Media & Entertainment",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Gaming",
+      "Media & Entertainment",
+      "Consulting",
+      "Manufacturing"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 208000,
+    "salary_max": 286000,
+    "engagement_score": 0.3561749948405567,
+    "profile_completeness": 0.9892433129142058,
+    "connections": 1841,
+    "recommendations_received": 17
+  },
+  {
+    "member_id": "M0062",
+    "name": "Professional 63",
+    "current_title": "Software Engineer",
+    "past_titles": [
+      "Technical Support Engineer"
+    ],
+    "skills": [
+      "Django",
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "Angular",
+      "Node.js",
+      "SQL",
+      "NoSQL",
+      "React",
+      "Java",
+      "Vue.js"
+    ],
+    "seniority": "Mid",
+    "experience_years": 4,
+    "education": "Master",
+    "university": "Carnegie Mellon",
+    "certifications": [],
+    "bio": "Experienced Software Engineer with 4 years in SaaS. Specialized in Django, JavaScript, TypeScript. ",
+    "industries": [
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "Education Technology",
+      "Cloud Computing",
+      "E-commerce"
+    ],
+    "location": {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0853,
+      "lon": 34.7818
+    },
+    "open_to_work": true,
+    "remote_preference": "remote",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.3225521204369867,
+    "profile_completeness": 0.8980593057406856,
+    "connections": 1309,
+    "recommendations_received": 0
+  },
+  {
+    "member_id": "M0063",
+    "name": "Professional 64",
+    "current_title": "Software Engineer",
+    "past_titles": [
+      "Technical Support Engineer"
+    ],
+    "skills": [
+      "Node.js",
+      "SQL",
+      "Python",
+      "TypeScript",
+      "Vue.js",
+      "Django",
+      "NoSQL",
+      "React",
+      "Angular",
+      "JavaScript"
+    ],
+    "seniority": "Mid",
+    "experience_years": 3,
+    "education": "Bachelor",
+    "university": "UC Berkeley",
+    "certifications": [],
+    "bio": "Experienced Software Engineer with 3 years in Telecommunications. Specialized in Node.js, SQL, Python. ",
+    "industries": [
+      "Telecommunications"
+    ],
+    "preferred_industries": [
+      "Cybersecurity",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "country": "India",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.46583282434370443,
+    "profile_completeness": 0.9628774966521422,
+    "connections": 1402,
+    "recommendations_received": 16
+  },
+  {
+    "member_id": "M0064",
+    "name": "Professional 65",
+    "current_title": "Frontend Developer",
+    "past_titles": [
+      "Junior Software Engineer",
+      "Associate Data Analyst"
+    ],
+    "skills": [
+      "Next.js",
+      "Tailwind",
+      "Python",
+      "HTML5",
+      "CSS3",
+      "Confluence",
+      "Webpack",
+      "JIRA",
+      "Vue.js",
+      "Redux",
+      "Java",
+      "Angular",
+      "React",
+      "Git"
+    ],
+    "seniority": "Mid",
+    "experience_years": 5,
+    "education": "Self-taught",
+    "university": null,
+    "certifications": [],
+    "bio": "Experienced Frontend Developer with 5 years in Cloud Computing, E-commerce. Specialized in Next.js, Tailwind, Python. ",
+    "industries": [
+      "Cloud Computing",
+      "E-commerce"
+    ],
+    "preferred_industries": [
+      "Telecommunications",
+      "Gaming"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "country": "India",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "open_to_work": true,
+    "remote_preference": "hybrid",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.8640433119544209,
+    "profile_completeness": 0.9744223521447717,
+    "connections": 1201,
+    "recommendations_received": 13
+  },
+  {
+    "member_id": "M0065",
+    "name": "Professional 66",
+    "current_title": "Engineering Team Lead",
+    "past_titles": [
+      "Lead QA Engineer",
+      "Senior DevOps Engineer"
+    ],
+    "skills": [
+      "Java",
+      "Django",
+      "Project Management",
+      "TypeScript",
+      "Python",
+      "React",
+      "Angular",
+      "Vue.js",
+      "Leadership",
+      "Node.js",
+      "SQL",
+      "NoSQL",
+      "JavaScript",
+      "Agile"
+    ],
+    "seniority": "Lead",
+    "experience_years": 10,
+    "education": "Bachelor",
+    "university": "University of Toronto",
+    "certifications": [],
+    "bio": "Experienced Engineering Team Lead with 10 years in Telecommunications, SaaS. Specialized in Java, Django, Project Management. ",
+    "industries": [
+      "Telecommunications",
+      "SaaS",
+      "Technology"
+    ],
+    "preferred_industries": [
+      "E-commerce",
+      "Fintech"
+    ],
+    "location": {
+      "city": "Austin",
+      "country": "USA",
+      "lat": 30.2672,
+      "lon": -97.7431
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.7869383999934871,
+    "profile_completeness": 0.9111305748027112,
+    "connections": 862,
+    "recommendations_received": 7
+  },
+  {
+    "member_id": "M0066",
+    "name": "Professional 67",
+    "current_title": "Staff Engineer",
+    "past_titles": [
+      "Senior Full Stack Developer",
+      "Senior DevOps Engineer",
+      "Senior Software Engineer",
+      "Technical Lead"
+    ],
+    "skills": [
+      "Java",
+      "Scrum",
+      "Problem Solving",
+      "Node.js",
+      "Vue.js",
+      "TypeScript",
+      "SQL",
+      "JavaScript",
+      "Django",
+      "Python",
+      "Agile",
+      "Angular",
+      "React",
+      "NoSQL"
+    ],
+    "seniority": "Principal",
+    "experience_years": 17,
+    "education": "Master",
+    "university": "IIT Delhi",
+    "certifications": [],
+    "bio": "Experienced Staff Engineer with 17 years in Gaming, Education Technology. Specialized in Java, Scrum, Problem Solving. ",
+    "industries": [
+      "Gaming",
+      "Education Technology",
+      "Healthcare"
+    ],
+    "preferred_industries": [
+      "Biotech",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Toronto",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.6495110376585257,
+    "profile_completeness": 0.8963823898363066,
+    "connections": 1452,
+    "recommendations_received": 10
+  },
+  {
+    "member_id": "M0067",
+    "name": "Professional 68",
+    "current_title": "Senior DevOps Engineer",
+    "past_titles": [
+      "Frontend Developer",
+      "Product Designer",
+      "Technical Support Engineer"
+    ],
+    "skills": [
+      "Docker",
+      "Project Management",
+      "Java",
+      "Puppet",
+      "GitHub Actions",
+      "Ansible",
+      "Chef",
+      "CI/CD",
+      "Python",
+      "Jenkins",
+      "Kubernetes",
+      "AWS",
+      "CloudFormation",
+      "Scrum",
+      "GitLab CI",
+      "Serverless",
+      "Terraform",
+      "Azure",
+      "GCP"
+    ],
+    "seniority": "Senior",
+    "experience_years": 8,
+    "education": "Bachelor",
+    "university": "ETH Zurich",
+    "certifications": [
+      "PMP",
+      "Certified Kubernetes Administrator",
+      "Scrum Master"
+    ],
+    "bio": "Experienced Senior DevOps Engineer with 8 years in Fintech, Technology. Specialized in Docker, Project Management, Java. Certified in PMP.",
+    "industries": [
+      "Fintech",
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Technology",
+      "Retail"
+    ],
+    "location": {
+      "city": "Berlin",
+      "country": "Germany",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.3082956776895247,
+    "profile_completeness": 0.8588252940524952,
+    "connections": 612,
+    "recommendations_received": 17
+  },
+  {
+    "member_id": "M0068",
+    "name": "Professional 69",
+    "current_title": "Lead QA Engineer",
+    "past_titles": [
+      "Frontend Developer",
+      "Data Analyst",
+      "QA Engineer"
+    ],
+    "skills": [
+      "React",
+      "Team Collaboration",
+      "Angular",
+      "Java",
+      "Vue.js",
+      "Project Management",
+      "Node.js",
+      "TypeScript",
+      "NoSQL",
+      "Communication",
+      "JavaScript",
+      "Python",
+      "Problem Solving",
+      "Django",
+      "SQL"
+    ],
+    "seniority": "Senior",
+    "experience_years": 5,
+    "education": "Master",
+    "university": "Imperial College London",
+    "certifications": [
+      "Google Cloud Professional",
+      "AWS Certified Solutions Architect",
+      "Certified Kubernetes Administrator"
+    ],
+    "bio": "Experienced Lead QA Engineer with 5 years in Cloud Computing, Technology. Specialized in React, Team Collaboration, Angular. Certified in Google Cloud Professional.",
+    "industries": [
+      "Cloud Computing",
+      "Technology"
+    ],
+    "preferred_industries": [
+      "Cybersecurity",
+      "Telecommunications",
+      "Gaming"
+    ],
+    "location": {
+      "city": "Seattle",
+      "country": "USA",
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "open_to_work": true,
+    "remote_preference": "remote",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.46083654797071166,
+    "profile_completeness": 0.9703818877073755,
+    "connections": 1467,
+    "recommendations_received": 18
+  },
+  {
+    "member_id": "M0069",
+    "name": "Professional 70",
+    "current_title": "Lead Software Engineer",
+    "past_titles": [
+      "Product Designer",
+      "Lead QA Engineer"
+    ],
+    "skills": [
+      "Python",
+      "TypeScript",
+      "SQL",
+      "JavaScript",
+      "Angular",
+      "Java",
+      "React",
+      "Scrum",
+      "Django",
+      "Project Management",
+      "NoSQL",
+      "Leadership",
+      "Node.js",
+      "Vue.js",
+      "Communication"
+    ],
+    "seniority": "Lead",
+    "experience_years": 12,
+    "education": "Bachelor",
+    "university": "UC Berkeley",
+    "certifications": [
+      "AWS Certified Solutions Architect"
+    ],
+    "bio": "Experienced Lead Software Engineer with 12 years in Healthcare, Retail. Specialized in Python, TypeScript, SQL. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Healthcare",
+      "Retail",
+      "Fintech"
+    ],
+    "preferred_industries": [
+      "Manufacturing",
+      "Gaming",
+      "Financial Services"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "country": "India",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.9782443690410885,
+    "profile_completeness": 0.7979129940933563,
+    "connections": 1348,
+    "recommendations_received": 8
+  },
+  {
+    "member_id": "M0070",
+    "name": "Professional 71",
+    "current_title": "Lead Data Scientist",
+    "past_titles": [
+      "Backend Developer",
+      "Data Analyst",
+      "DevOps Engineer"
+    ],
+    "skills": [
+      "Statistics",
+      "JavaScript",
+      "SQL",
+      "Computer Vision",
+      "Scikit-learn",
+      "Project Management",
+      "Tableau",
+      "NLP",
+      "Jupyter",
+      "PyTorch",
+      "Data Analysis",
+      "MLOps",
+      "Pandas",
+      "R",
+      "TensorFlow",
+      "NumPy",
+      "Python",
+      "NoSQL",
+      "Power BI",
+      "Scrum",
+      "Java",
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "seniority": "Lead",
+    "experience_years": 15,
+    "education": "Bachelor",
+    "university": "MIT",
+    "certifications": [
+      "Certified Kubernetes Administrator",
+      "AWS Certified Solutions Architect",
+      "Scrum Master"
+    ],
+    "bio": "Experienced Lead Data Scientist with 15 years in Media & Entertainment, Consulting. Specialized in Statistics, JavaScript, SQL. Certified in Certified Kubernetes Administrator.",
+    "industries": [
+      "Media & Entertainment",
+      "Consulting",
+      "Manufacturing"
+    ],
+    "preferred_industries": [
+      "Fintech",
+      "Retail"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 208000,
+    "salary_max": 286000,
+    "engagement_score": 0.9046027240877341,
+    "profile_completeness": 0.7037021844651863,
+    "connections": 897,
+    "recommendations_received": 12
+  },
+  {
+    "member_id": "M0071",
+    "name": "Professional 72",
+    "current_title": "Technical Support Engineer",
+    "past_titles": [],
+    "skills": [
+      "SQL",
+      "Django",
+      "JavaScript",
+      "Angular",
+      "Java",
+      "Node.js",
+      "NoSQL",
+      "React",
+      "Vue.js",
+      "TypeScript",
+      "Python"
+    ],
+    "seniority": "Entry",
+    "experience_years": 2,
+    "education": "Master",
+    "university": "Imperial College London",
+    "certifications": [],
+    "bio": "Experienced Technical Support Engineer with 2 years in Retail. Specialized in SQL, Django, JavaScript. ",
+    "industries": [
+      "Retail"
+    ],
+    "preferred_industries": [
+      "Telecommunications",
+      "Manufacturing",
+      "Biotech"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 78000,
+    "salary_max": 117000,
+    "engagement_score": 0.476189816452232,
+    "profile_completeness": 0.7739770205041009,
+    "connections": 1330,
+    "recommendations_received": 15
+  },
+  {
+    "member_id": "M0072",
+    "name": "Professional 73",
+    "current_title": "Distinguished Engineer",
+    "past_titles": [
+      "Technical Lead",
+      "Principal Engineer",
+      "Lead Software Engineer"
+    ],
+    "skills": [
+      "Node.js",
+      "Vue.js",
+      "Angular",
+      "NoSQL",
+      "SQL",
+      "JavaScript",
+      "React",
+      "Django",
+      "Agile",
+      "Java",
+      "TypeScript",
+      "Scrum",
+      "Python",
+      "Problem Solving"
+    ],
+    "seniority": "Principal",
+    "experience_years": 15,
+    "education": "PhD",
+    "university": "Georgia Tech",
+    "certifications": [],
+    "bio": "Experienced Distinguished Engineer with 15 years in Cloud Computing, Telecommunications. Specialized in Node.js, Vue.js, Angular. ",
+    "industries": [
+      "Cloud Computing",
+      "Telecommunications",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Retail",
+      "Gaming",
+      "Biotech"
+    ],
+    "location": {
+      "city": "Singapore",
+      "country": "Singapore",
+      "lat": 1.3521,
+      "lon": 103.8198
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.5555108761766663,
+    "profile_completeness": 0.9796201457765337,
+    "connections": 459,
+    "recommendations_received": 18
+  },
+  {
+    "member_id": "M0073",
+    "name": "Professional 74",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Engineering Team Lead",
+      "Senior Full Stack Developer",
+      "Principal Engineer",
+      "Senior Data Scientist"
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "Communication",
+      "NoSQL",
+      "JavaScript",
+      "Angular",
+      "SQL",
+      "Java",
+      "Project Management",
+      "Agile",
+      "Django",
+      "Vue.js",
+      "Leadership",
+      "Node.js",
+      "Python"
+    ],
+    "seniority": "Principal",
+    "experience_years": 14,
+    "education": "PhD",
+    "university": "Georgia Tech",
+    "certifications": [],
+    "bio": "Experienced Principal Engineer with 14 years in Healthcare, Financial Services. Specialized in React, TypeScript, Communication. ",
+    "industries": [
+      "Healthcare",
+      "Financial Services",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Fintech",
+      "Healthcare",
+      "Cybersecurity",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "country": "India",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "open_to_work": false,
+    "remote_preference": "remote",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.6942542045453618,
+    "profile_completeness": 0.8935093611720321,
+    "connections": 1374,
+    "recommendations_received": 12
+  },
+  {
+    "member_id": "M0074",
+    "name": "Professional 75",
+    "current_title": "Senior Software Engineer",
+    "past_titles": [
+      "Data Analyst",
+      "DevOps Engineer"
+    ],
+    "skills": [
+      "Django",
+      "SQL",
+      "Scrum",
+      "TypeScript",
+      "Node.js",
+      "Vue.js",
+      "NoSQL",
+      "Angular",
+      "React",
+      "Java",
+      "Project Management",
+      "Python",
+      "JavaScript"
+    ],
+    "seniority": "Senior",
+    "experience_years": 8,
+    "education": "Master",
+    "university": "Imperial College London",
+    "certifications": [
+      "Google Cloud Professional",
+      "Azure Administrator",
+      "Scrum Master"
+    ],
+    "bio": "Experienced Senior Software Engineer with 8 years in Healthcare, Financial Services. Specialized in Django, SQL, Scrum. Certified in Google Cloud Professional.",
+    "industries": [
+      "Healthcare",
+      "Financial Services"
+    ],
+    "preferred_industries": [
+      "SaaS",
+      "Biotech",
+      "E-commerce"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 169000,
+    "salary_max": 234000,
+    "engagement_score": 0.5438102076449526,
+    "profile_completeness": 0.7292869093377127,
+    "connections": 1528,
+    "recommendations_received": 14
+  },
+  {
+    "member_id": "M0075",
+    "name": "Professional 76",
+    "current_title": "Senior Full Stack Developer",
+    "past_titles": [
+      "Data Analyst",
+      "Software Engineer"
+    ],
+    "skills": [
+      "Django",
+      "JavaScript",
+      "Communication",
+      "Leadership",
+      "Vue.js",
+      "Project Management",
+      "Angular",
+      "TypeScript",
+      "Java",
+      "Node.js",
+      "SQL",
+      "Python",
+      "React",
+      "NoSQL"
+    ],
+    "seniority": "Senior",
+    "experience_years": 5,
+    "education": "Bachelor",
+    "university": "IIT Delhi",
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "Scrum Master"
+    ],
+    "bio": "Experienced Senior Full Stack Developer with 5 years in Consulting, Manufacturing. Specialized in Django, JavaScript, Communication. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Consulting",
+      "Manufacturing"
+    ],
+    "preferred_industries": [
+      "Consulting",
+      "Education Technology"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "country": "USA",
+      "lat": 37.7749,
+      "lon": -122.4194
+    },
+    "open_to_work": true,
+    "remote_preference": "remote",
+    "salary_min": 169000,
+    "salary_max": 234000,
+    "engagement_score": 0.7041435336412969,
+    "profile_completeness": 0.9398507070660129,
+    "connections": 1149,
+    "recommendations_received": 5
+  },
+  {
+    "member_id": "M0076",
+    "name": "Professional 77",
+    "current_title": "Senior Data Scientist",
+    "past_titles": [
+      "Data Analyst",
+      "DevOps Engineer",
+      "Associate Data Analyst"
+    ],
+    "skills": [
+      "Statistics",
+      "Power BI",
+      "Machine Learning",
+      "Data Analysis",
+      "Project Management",
+      "Pandas",
+      "TensorFlow",
+      "Computer Vision",
+      "JavaScript",
+      "Deep Learning",
+      "Scrum",
+      "Java",
+      "Problem Solving",
+      "NumPy",
+      "R",
+      "Jupyter",
+      "SQL",
+      "Tableau",
+      "NoSQL",
+      "Agile",
+      "NLP"
+    ],
+    "seniority": "Senior",
+    "experience_years": 7,
+    "education": "Bachelor",
+    "university": "IIT Delhi",
+    "certifications": [],
+    "bio": "Experienced Senior Data Scientist with 7 years in Biotech, Consulting. Specialized in Statistics, Power BI, Machine Learning. ",
+    "industries": [
+      "Biotech",
+      "Consulting"
+    ],
+    "preferred_industries": [
+      "Media & Entertainment",
+      "Retail",
+      "Healthcare",
+      "Manufacturing"
+    ],
+    "location": {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3676,
+      "lon": 4.9041
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.4309690059736818,
+    "profile_completeness": 0.9525955642409645,
+    "connections": 1318,
+    "recommendations_received": 1
+  },
+  {
+    "member_id": "M0077",
+    "name": "Professional 78",
+    "current_title": "Senior DevOps Engineer",
+    "past_titles": [
+      "Backend Developer",
+      "Junior Software Engineer"
+    ],
+    "skills": [
+      "GitHub Actions",
+      "Ansible",
+      "Chef",
+      "Docker",
+      "AWS",
+      "Python",
+      "GitLab CI",
+      "Agile",
+      "Azure",
+      "GCP",
+      "Project Management",
+      "Jenkins",
+      "Team Collaboration",
+      "Serverless",
+      "Java",
+      "CloudFormation",
+      "Terraform",
+      "Scrum",
+      "Puppet"
+    ],
+    "seniority": "Senior",
+    "experience_years": 5,
+    "education": "Bachelor",
+    "university": "IIT Delhi",
+    "certifications": [
+      "PMP",
+      "AWS Certified Solutions Architect"
+    ],
+    "bio": "Experienced Senior DevOps Engineer with 5 years in E-commerce, Education Technology. Specialized in GitHub Actions, Ansible, Chef. Certified in PMP.",
+    "industries": [
+      "E-commerce",
+      "Education Technology"
+    ],
+    "preferred_industries": [
+      "SaaS",
+      "Retail",
+      "E-commerce",
+      "Consulting"
+    ],
+    "location": {
+      "city": "Boston",
+      "country": "USA",
+      "lat": 42.3601,
+      "lon": -71.0589
+    },
+    "open_to_work": true,
+    "remote_preference": "hybrid",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.5083962545720255,
+    "profile_completeness": 0.9997938007836723,
+    "connections": 971,
+    "recommendations_received": 8
+  },
+  {
+    "member_id": "M0078",
+    "name": "Professional 79",
+    "current_title": "Senior DevOps Engineer",
+    "past_titles": [
+      "Backend Developer",
+      "Technical Support Engineer"
+    ],
+    "skills": [
+      "Problem Solving",
+      "GCP",
+      "Kubernetes",
+      "Project Management",
+      "Java",
+      "Jenkins",
+      "CloudFormation",
+      "Agile",
+      "Serverless",
+      "Ansible",
+      "AWS",
+      "Docker",
+      "GitHub Actions",
+      "Chef"
+    ],
+    "seniority": "Senior",
+    "experience_years": 5,
+    "education": "Master",
+    "university": "NUS",
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "Azure Administrator"
+    ],
+    "bio": "Experienced Senior DevOps Engineer with 5 years in E-commerce, Healthcare. Specialized in Problem Solving, GCP, Kubernetes. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "E-commerce",
+      "Healthcare"
+    ],
+    "preferred_industries": [
+      "Education Technology",
+      "Fintech",
+      "Gaming",
+      "Healthcare"
+    ],
+    "location": {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3676,
+      "lon": 4.9041
+    },
+    "open_to_work": true,
+    "remote_preference": "hybrid",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.7979763941874183,
+    "profile_completeness": 0.9485445408095898,
+    "connections": 1609,
+    "recommendations_received": 12
+  },
+  {
+    "member_id": "M0079",
+    "name": "Professional 80",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Lead QA Engineer",
+      "Data Analyst",
+      "DevOps Engineer",
+      "Frontend Developer"
+    ],
+    "skills": [
+      "Django",
+      "Project Management",
+      "React",
+      "Vue.js",
+      "Node.js",
+      "Leadership",
+      "JavaScript",
+      "NoSQL",
+      "Python",
+      "SQL",
+      "Angular",
+      "Java",
+      "TypeScript"
+    ],
+    "seniority": "Lead",
+    "experience_years": 10,
+    "education": "Bachelor",
+    "university": "Cornell",
+    "certifications": [
+      "Azure Administrator",
+      "Data Science Certification"
+    ],
+    "bio": "Experienced Principal Engineer with 10 years in Biotech, E-commerce. Specialized in Django, Project Management, React. Certified in Azure Administrator.",
+    "industries": [
+      "Biotech",
+      "E-commerce",
+      "Consulting"
+    ],
+    "preferred_industries": [
+      "Cybersecurity",
+      "Retail",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0853,
+      "lon": 34.7818
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.8518125574336777,
+    "profile_completeness": 0.9682463974115668,
+    "connections": 1611,
+    "recommendations_received": 1
+  },
+  {
+    "member_id": "M0080",
+    "name": "Professional 81",
+    "current_title": "QA Engineer",
+    "past_titles": [],
+    "skills": [
+      "Java",
+      "JavaScript",
+      "Node.js",
+      "Django",
+      "Python",
+      "TypeScript",
+      "NoSQL",
+      "React"
+    ],
+    "seniority": "Entry",
+    "experience_years": 0,
+    "education": "PhD",
+    "university": "UC Berkeley",
+    "certifications": [],
+    "bio": "Experienced QA Engineer with 0 years in Retail. Specialized in Java, JavaScript, Node.js. ",
+    "industries": [
+      "Retail"
+    ],
+    "preferred_industries": [
+      "Fintech",
+      "Education Technology"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": true,
+    "remote_preference": "on-site",
+    "salary_min": 60000,
+    "salary_max": 90000,
+    "engagement_score": 0.7651561679889275,
+    "profile_completeness": 0.8946733627442831,
+    "connections": 156,
+    "recommendations_received": 12
+  },
+  {
+    "member_id": "M0081",
+    "name": "Professional 82",
+    "current_title": "Senior Engineering Manager",
+    "past_titles": [
+      "Lead Data Scientist",
+      "Distinguished Engineer",
+      "Lead Software Engineer",
+      "Staff Engineer"
+    ],
+    "skills": [
+      "Django",
+      "NoSQL",
+      "Node.js",
+      "Python",
+      "Communication",
+      "Vue.js",
+      "Java",
+      "Angular",
+      "TypeScript",
+      "Leadership",
+      "Scrum",
+      "SQL",
+      "JavaScript",
+      "React"
+    ],
+    "seniority": "Director",
+    "experience_years": 19,
+    "education": "Master",
+    "university": "Cornell",
+    "certifications": [],
+    "bio": "Experienced Senior Engineering Manager with 19 years in E-commerce, Financial Services. Specialized in Django, NoSQL, Node.js. ",
+    "industries": [
+      "E-commerce",
+      "Financial Services",
+      "Media & Entertainment"
+    ],
+    "preferred_industries": [
+      "Education Technology",
+      "Consulting",
+      "Biotech"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 325000,
+    "salary_max": 520000,
+    "engagement_score": 0.7491033039618886,
+    "profile_completeness": 0.9031411233757132,
+    "connections": 190,
+    "recommendations_received": 16
+  },
+  {
+    "member_id": "M0082",
+    "name": "Professional 83",
+    "current_title": "Principal Data Scientist",
+    "past_titles": [
+      "Senior Software Engineer",
+      "Engineering Team Lead",
+      "Technical Lead",
+      "Senior DevOps Engineer"
+    ],
+    "skills": [
+      "Deep Learning",
+      "Machine Learning",
+      "Power BI",
+      "Statistics",
+      "Data Analysis",
+      "R",
+      "MLOps",
+      "Leadership",
+      "Scikit-learn",
+      "NLP",
+      "Agile",
+      "Java",
+      "Communication",
+      "NumPy",
+      "Computer Vision",
+      "Pandas",
+      "Tableau"
+    ],
+    "seniority": "Principal",
+    "experience_years": 12,
+    "education": "Master",
+    "university": "Stanford University",
+    "certifications": [
+      "Scrum Master"
+    ],
+    "bio": "Experienced Principal Data Scientist with 12 years in Telecommunications, E-commerce. Specialized in Deep Learning, Machine Learning, Power BI. Certified in Scrum Master.",
+    "industries": [
+      "Telecommunications",
+      "E-commerce",
+      "Retail"
+    ],
+    "preferred_industries": [
+      "Telecommunications",
+      "Cybersecurity",
+      "Technology"
+    ],
+    "location": {
+      "city": "Bangalore",
+      "country": "India",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.6464214039602867,
+    "profile_completeness": 0.7338230987811425,
+    "connections": 1073,
+    "recommendations_received": 20
+  },
+  {
+    "member_id": "M0083",
+    "name": "Professional 84",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Senior Software Engineer",
+      "Technical Lead",
+      "Senior Data Scientist",
+      "Senior Full Stack Developer"
+    ],
+    "skills": [
+      "Problem Solving",
+      "Java",
+      "Python",
+      "SQL",
+      "Scrum",
+      "Communication",
+      "React",
+      "TypeScript",
+      "Agile",
+      "Angular",
+      "Node.js",
+      "JavaScript",
+      "Django",
+      "NoSQL",
+      "Vue.js"
+    ],
+    "seniority": "Principal",
+    "experience_years": 13,
+    "education": "PhD",
+    "university": "MIT",
+    "certifications": [],
+    "bio": "Experienced Principal Engineer with 13 years in Education Technology, Cloud Computing. Specialized in Problem Solving, Java, Python. ",
+    "industries": [
+      "Education Technology",
+      "Cloud Computing",
+      "Financial Services"
+    ],
+    "preferred_industries": [
+      "Consulting",
+      "Biotech",
+      "Healthcare",
+      "Retail"
+    ],
+    "location": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lon": 139.6503
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.5735120520778447,
+    "profile_completeness": 0.890288274205977,
+    "connections": 1759,
+    "recommendations_received": 20
+  },
+  {
+    "member_id": "M0084",
+    "name": "Professional 85",
+    "current_title": "Engineering Manager",
+    "past_titles": [
+      "Principal Data Scientist",
+      "Engineering Team Lead",
+      "Lead Software Engineer",
+      "Lead Data Scientist"
+    ],
+    "skills": [
+      "SQL",
+      "Leadership",
+      "Python",
+      "React",
+      "JavaScript",
+      "Java",
+      "NoSQL",
+      "Vue.js",
+      "Node.js",
+      "Angular",
+      "TypeScript",
+      "Agile",
+      "Django"
+    ],
+    "seniority": "Director",
+    "experience_years": 25,
+    "education": "Master",
+    "university": "Cornell",
+    "certifications": [],
+    "bio": "Experienced Engineering Manager with 25 years in Retail, Healthcare. Specialized in SQL, Leadership, Python. ",
+    "industries": [
+      "Retail",
+      "Healthcare",
+      "Media & Entertainment"
+    ],
+    "preferred_industries": [
+      "E-commerce",
+      "Biotech",
+      "Technology"
+    ],
+    "location": {
+      "city": "Boston",
+      "country": "USA",
+      "lat": 42.3601,
+      "lon": -71.0589
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.8649754926601587,
+    "profile_completeness": 0.7815941785064061,
+    "connections": 180,
+    "recommendations_received": 8
+  },
+  {
+    "member_id": "M0085",
+    "name": "Professional 86",
+    "current_title": "Engineering Manager",
+    "past_titles": [
+      "Staff Engineer",
+      "Principal Engineer",
+      "Lead Software Engineer",
+      "Engineering Team Lead"
+    ],
+    "skills": [
+      "Java",
+      "SQL",
+      "NoSQL",
+      "Communication",
+      "Project Management",
+      "TypeScript",
+      "Django",
+      "Python",
+      "Node.js",
+      "Angular",
+      "Problem Solving",
+      "Vue.js",
+      "React",
+      "JavaScript",
+      "Team Collaboration"
+    ],
+    "seniority": "Director",
+    "experience_years": 24,
+    "education": "Master",
+    "university": "UC Berkeley",
+    "certifications": [
+      "Scrum Master",
+      "Certified Kubernetes Administrator",
+      "Google Cloud Professional"
+    ],
+    "bio": "Experienced Engineering Manager with 24 years in Financial Services, Retail. Specialized in Java, SQL, NoSQL. Certified in Scrum Master.",
+    "industries": [
+      "Financial Services",
+      "Retail",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Manufacturing",
+      "Consulting",
+      "Fintech"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.4898805706068716,
+    "profile_completeness": 0.7233661209900736,
+    "connections": 813,
+    "recommendations_received": 3
+  },
+  {
+    "member_id": "M0086",
+    "name": "Professional 87",
+    "current_title": "Principal Data Scientist",
+    "past_titles": [
+      "Senior DevOps Engineer",
+      "Lead Software Engineer",
+      "Senior Data Scientist"
+    ],
+    "skills": [
+      "MLOps",
+      "JavaScript",
+      "Tableau",
+      "Pandas",
+      "Python",
+      "Data Analysis",
+      "PyTorch",
+      "Computer Vision",
+      "NumPy",
+      "Statistics",
+      "Deep Learning",
+      "NoSQL",
+      "SQL",
+      "Machine Learning",
+      "Scikit-learn",
+      "TensorFlow",
+      "R",
+      "Problem Solving",
+      "Java",
+      "Jupyter"
+    ],
+    "seniority": "Principal",
+    "experience_years": 12,
+    "education": "Master",
+    "university": "Imperial College London",
+    "certifications": [],
+    "bio": "Experienced Principal Data Scientist with 12 years in Technology, E-commerce. Specialized in MLOps, JavaScript, Tableau. ",
+    "industries": [
+      "Technology",
+      "E-commerce",
+      "Retail"
+    ],
+    "preferred_industries": [
+      "Technology",
+      "Media & Entertainment",
+      "Cloud Computing",
+      "Biotech"
+    ],
+    "location": {
+      "city": "London",
+      "country": "UK",
+      "lat": 51.5074,
+      "lon": -0.1278
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.8943041914452452,
+    "profile_completeness": 0.9181645117122917,
+    "connections": 262,
+    "recommendations_received": 6
+  },
+  {
+    "member_id": "M0087",
+    "name": "Professional 88",
+    "current_title": "Distinguished Engineer",
+    "past_titles": [
+      "Lead Software Engineer",
+      "Technical Lead",
+      "Principal Engineer",
+      "Lead QA Engineer"
+    ],
+    "skills": [
+      "Communication",
+      "Vue.js",
+      "Node.js",
+      "Java",
+      "SQL",
+      "JavaScript",
+      "Scrum",
+      "TypeScript",
+      "Python",
+      "React",
+      "Django",
+      "Angular",
+      "NoSQL"
+    ],
+    "seniority": "Principal",
+    "experience_years": 15,
+    "education": "PhD",
+    "university": "University of Toronto",
+    "certifications": [
+      "Certified Kubernetes Administrator",
+      "Azure Administrator"
+    ],
+    "bio": "Experienced Distinguished Engineer with 15 years in Biotech, Fintech. Specialized in Communication, Vue.js, Node.js. Certified in Certified Kubernetes Administrator.",
+    "industries": [
+      "Biotech",
+      "Fintech",
+      "Gaming"
+    ],
+    "preferred_industries": [
+      "Healthcare",
+      "E-commerce"
+    ],
+    "location": {
+      "city": "Toronto",
+      "country": "Canada",
+      "lat": 43.6532,
+      "lon": -79.3832
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.8459558877282041,
+    "profile_completeness": 0.8754124107412387,
+    "connections": 368,
+    "recommendations_received": 3
+  },
+  {
+    "member_id": "M0088",
+    "name": "Professional 89",
+    "current_title": "Backend Developer",
+    "past_titles": [
+      "QA Engineer",
+      "Junior Software Engineer"
+    ],
+    "skills": [
+      "Flask",
+      "Node.js",
+      "Express.js",
+      "Django",
+      "SQL",
+      "Ruby on Rails",
+      "Spring Boot",
+      "Python",
+      "MongoDB",
+      "Java",
+      "JavaScript",
+      "NoSQL",
+      "FastAPI"
+    ],
+    "seniority": "Mid",
+    "experience_years": 5,
+    "education": "PhD",
+    "university": "UC Berkeley",
+    "certifications": [],
+    "bio": "Experienced Backend Developer with 5 years in Healthcare, Fintech. Specialized in Flask, Node.js, Express.js. ",
+    "industries": [
+      "Healthcare",
+      "Fintech"
+    ],
+    "preferred_industries": [
+      "Fintech",
+      "Consulting"
+    ],
+    "location": {
+      "city": "Berlin",
+      "country": "Germany",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    "open_to_work": true,
+    "remote_preference": "remote",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.7740283638923502,
+    "profile_completeness": 0.7780500378163672,
+    "connections": 406,
+    "recommendations_received": 0
+  },
+  {
+    "member_id": "M0089",
+    "name": "Professional 90",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Backend Developer",
+      "Senior DevOps Engineer",
+      "Senior Data Scientist",
+      "Frontend Developer"
+    ],
+    "skills": [
+      "Python",
+      "Communication",
+      "TypeScript",
+      "JavaScript",
+      "NoSQL",
+      "Angular",
+      "SQL",
+      "Vue.js",
+      "Team Collaboration",
+      "Node.js",
+      "React",
+      "Django",
+      "Java"
+    ],
+    "seniority": "Lead",
+    "experience_years": 15,
+    "education": "Bachelor",
+    "university": "ETH Zurich",
+    "certifications": [
+      "AWS Certified Solutions Architect",
+      "Data Science Certification"
+    ],
+    "bio": "Experienced Principal Engineer with 15 years in Education Technology, Financial Services. Specialized in Python, Communication, TypeScript. Certified in AWS Certified Solutions Architect.",
+    "industries": [
+      "Education Technology",
+      "Financial Services",
+      "Gaming"
+    ],
+    "preferred_industries": [
+      "Financial Services",
+      "Healthcare",
+      "Telecommunications"
+    ],
+    "location": {
+      "city": "Berlin",
+      "country": "Germany",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    "open_to_work": false,
+    "remote_preference": "any",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.6472884738492787,
+    "profile_completeness": 0.8148188315701773,
+    "connections": 923,
+    "recommendations_received": 5
+  },
+  {
+    "member_id": "M0090",
+    "name": "Professional 91",
+    "current_title": "Senior Data Scientist",
+    "past_titles": [
+      "DevOps Engineer",
+      "Associate Data Analyst",
+      "Frontend Developer"
+    ],
+    "skills": [
+      "Scikit-learn",
+      "NoSQL",
+      "Computer Vision",
+      "NumPy",
+      "R",
+      "Tableau",
+      "SQL",
+      "Java",
+      "Jupyter",
+      "Deep Learning",
+      "PyTorch",
+      "JavaScript",
+      "Statistics",
+      "Machine Learning",
+      "NLP",
+      "Scrum",
+      "TensorFlow",
+      "Power BI",
+      "Python",
+      "Team Collaboration",
+      "Data Analysis"
+    ],
+    "seniority": "Senior",
+    "experience_years": 6,
+    "education": "Master",
+    "university": "NUS",
+    "certifications": [
+      "Azure Administrator",
+      "Certified Kubernetes Administrator",
+      "Data Science Certification"
+    ],
+    "bio": "Experienced Senior Data Scientist with 6 years in Cloud Computing, Media & Entertainment. Specialized in Scikit-learn, NoSQL, Computer Vision. Certified in Azure Administrator.",
+    "industries": [
+      "Cloud Computing",
+      "Media & Entertainment"
+    ],
+    "preferred_industries": [
+      "Technology",
+      "Media & Entertainment"
+    ],
+    "location": {
+      "city": "Singapore",
+      "country": "Singapore",
+      "lat": 1.3521,
+      "lon": 103.8198
+    },
+    "open_to_work": true,
+    "remote_preference": "hybrid",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.32051242237564426,
+    "profile_completeness": 0.9432068097111693,
+    "connections": 625,
+    "recommendations_received": 1
+  },
+  {
+    "member_id": "M0091",
+    "name": "Professional 92",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Senior Full Stack Developer",
+      "Senior Data Scientist"
+    ],
+    "skills": [
+      "Django",
+      "Project Management",
+      "Python",
+      "TypeScript",
+      "Angular",
+      "Vue.js",
+      "Communication",
+      "Java",
+      "Node.js",
+      "React",
+      "JavaScript",
+      "SQL",
+      "NoSQL"
+    ],
+    "seniority": "Lead",
+    "experience_years": 13,
+    "education": "Bachelor",
+    "university": "Stanford University",
+    "certifications": [],
+    "bio": "Experienced Principal Engineer with 13 years in Fintech, Telecommunications. Specialized in Django, Project Management, Python. ",
+    "industries": [
+      "Fintech",
+      "Telecommunications",
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "Retail"
+    ],
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lon": 2.3522
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.6433054940892354,
+    "profile_completeness": 0.7270772130552708,
+    "connections": 526,
+    "recommendations_received": 19
+  },
+  {
+    "member_id": "M0092",
+    "name": "Professional 93",
+    "current_title": "DevOps Engineer",
+    "past_titles": [
+      "Junior Software Engineer",
+      "Junior Frontend Developer"
+    ],
+    "skills": [
+      "GCP",
+      "CI/CD",
+      "Jenkins",
+      "AWS",
+      "GitLab CI",
+      "Docker",
+      "Python",
+      "Chef",
+      "GitHub Actions",
+      "CloudFormation",
+      "Kubernetes",
+      "Serverless",
+      "Puppet"
+    ],
+    "seniority": "Mid",
+    "experience_years": 2,
+    "education": "PhD",
+    "university": "MIT",
+    "certifications": [],
+    "bio": "Experienced DevOps Engineer with 2 years in Fintech. Specialized in GCP, CI/CD, Jenkins. ",
+    "industries": [
+      "Fintech"
+    ],
+    "preferred_industries": [
+      "Biotech",
+      "Telecommunications",
+      "Financial Services",
+      "Media & Entertainment"
+    ],
+    "location": {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0853,
+      "lon": 34.7818
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.39551616820024305,
+    "profile_completeness": 0.7472511658050537,
+    "connections": 1992,
+    "recommendations_received": 13
+  },
+  {
+    "member_id": "M0093",
+    "name": "Professional 94",
+    "current_title": "Director of Engineering",
+    "past_titles": [
+      "Distinguished Engineer",
+      "Principal Engineer",
+      "Lead Data Scientist"
+    ],
+    "skills": [
+      "Scrum",
+      "React",
+      "JavaScript",
+      "Communication",
+      "Python",
+      "SQL",
+      "Angular",
+      "NoSQL",
+      "Java",
+      "Agile",
+      "Problem Solving",
+      "Django",
+      "Vue.js",
+      "Node.js",
+      "TypeScript"
+    ],
+    "seniority": "Director",
+    "experience_years": 22,
+    "education": "PhD",
+    "university": "Georgia Tech",
+    "certifications": [
+      "Scrum Master"
+    ],
+    "bio": "Experienced Director of Engineering with 22 years in Healthcare, E-commerce. Specialized in Scrum, React, JavaScript. Certified in Scrum Master.",
+    "industries": [
+      "Healthcare",
+      "E-commerce",
+      "Media & Entertainment"
+    ],
+    "preferred_industries": [
+      "Cybersecurity",
+      "Manufacturing"
+    ],
+    "location": {
+      "city": "London",
+      "country": "UK",
+      "lat": 51.5074,
+      "lon": -0.1278
+    },
+    "open_to_work": false,
+    "remote_preference": "remote",
+    "salary_min": 250000,
+    "salary_max": 400000,
+    "engagement_score": 0.4856487083940133,
+    "profile_completeness": 0.7748622589405836,
+    "connections": 188,
+    "recommendations_received": 11
+  },
+  {
+    "member_id": "M0094",
+    "name": "Professional 95",
+    "current_title": "Senior Software Engineer",
+    "past_titles": [
+      "Junior Software Engineer",
+      "Associate Data Analyst"
+    ],
+    "skills": [
+      "Vue.js",
+      "Django",
+      "Angular",
+      "Java",
+      "Node.js",
+      "SQL",
+      "TypeScript",
+      "JavaScript",
+      "Team Collaboration",
+      "Python",
+      "Scrum",
+      "NoSQL",
+      "React",
+      "Agile",
+      "Communication"
+    ],
+    "seniority": "Senior",
+    "experience_years": 5,
+    "education": "Bachelor",
+    "university": "University of Toronto",
+    "certifications": [],
+    "bio": "Experienced Senior Software Engineer with 5 years in Media & Entertainment, SaaS. Specialized in Vue.js, Django, Angular. ",
+    "industries": [
+      "Media & Entertainment",
+      "SaaS"
+    ],
+    "preferred_industries": [
+      "Healthcare",
+      "Retail",
+      "Financial Services",
+      "Media & Entertainment"
+    ],
+    "location": {
+      "city": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 169000,
+    "salary_max": 234000,
+    "engagement_score": 0.793153252614254,
+    "profile_completeness": 0.8293970002437582,
+    "connections": 1388,
+    "recommendations_received": 5
+  },
+  {
+    "member_id": "M0095",
+    "name": "Professional 96",
+    "current_title": "Principal Data Scientist",
+    "past_titles": [
+      "Lead Data Scientist",
+      "Senior Software Engineer",
+      "Engineering Team Lead"
+    ],
+    "skills": [
+      "Tableau",
+      "NLP",
+      "Computer Vision",
+      "NoSQL",
+      "Scikit-learn",
+      "Machine Learning",
+      "Java",
+      "Statistics",
+      "SQL",
+      "Agile",
+      "Power BI",
+      "JavaScript",
+      "Python",
+      "TensorFlow",
+      "MLOps",
+      "PyTorch",
+      "R",
+      "Data Analysis",
+      "Deep Learning",
+      "Project Management",
+      "NumPy",
+      "Pandas",
+      "Jupyter"
+    ],
+    "seniority": "Principal",
+    "experience_years": 18,
+    "education": "Master",
+    "university": "University of Washington",
+    "certifications": [
+      "Data Science Certification",
+      "Certified Kubernetes Administrator"
+    ],
+    "bio": "Experienced Principal Data Scientist with 18 years in Telecommunications, Financial Services. Specialized in Tableau, NLP, Computer Vision. Certified in Data Science Certification.",
+    "industries": [
+      "Telecommunications",
+      "Financial Services",
+      "Manufacturing"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "SaaS",
+      "Cybersecurity"
+    ],
+    "location": {
+      "city": "Berlin",
+      "country": "Germany",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.36379581428547547,
+    "profile_completeness": 0.8632378087659041,
+    "connections": 428,
+    "recommendations_received": 11
+  },
+  {
+    "member_id": "M0096",
+    "name": "Professional 97",
+    "current_title": "Lead Data Scientist",
+    "past_titles": [
+      "Senior Software Engineer",
+      "Lead QA Engineer",
+      "Frontend Developer"
+    ],
+    "skills": [
+      "Java",
+      "Deep Learning",
+      "Problem Solving",
+      "Machine Learning",
+      "JavaScript",
+      "Data Analysis",
+      "Tableau",
+      "R",
+      "Scikit-learn",
+      "NLP",
+      "Python",
+      "PyTorch",
+      "Pandas",
+      "Statistics",
+      "Power BI",
+      "NumPy",
+      "NoSQL",
+      "Computer Vision",
+      "SQL",
+      "Jupyter",
+      "MLOps",
+      "TensorFlow",
+      "Communication"
+    ],
+    "seniority": "Lead",
+    "experience_years": 13,
+    "education": "Bachelor",
+    "university": "NUS",
+    "certifications": [],
+    "bio": "Experienced Lead Data Scientist with 13 years in Education Technology, Financial Services. Specialized in Java, Deep Learning, Problem Solving. ",
+    "industries": [
+      "Education Technology",
+      "Financial Services",
+      "Biotech"
+    ],
+    "preferred_industries": [
+      "Consulting",
+      "Biotech"
+    ],
+    "location": {
+      "city": "Boston",
+      "country": "USA",
+      "lat": 42.3601,
+      "lon": -71.0589
+    },
+    "open_to_work": true,
+    "remote_preference": "hybrid",
+    "salary_min": 160000,
+    "salary_max": 220000,
+    "engagement_score": 0.3298731304434122,
+    "profile_completeness": 0.7235105566418467,
+    "connections": 1449,
+    "recommendations_received": 13
+  },
+  {
+    "member_id": "M0097",
+    "name": "Professional 98",
+    "current_title": "DevOps Engineer",
+    "past_titles": [
+      "Junior Frontend Developer",
+      "Junior Software Engineer"
+    ],
+    "skills": [
+      "GitLab CI",
+      "Puppet",
+      "CloudFormation",
+      "Docker",
+      "GCP",
+      "Ansible",
+      "Terraform",
+      "Python",
+      "Jenkins",
+      "Kubernetes",
+      "Serverless"
+    ],
+    "seniority": "Mid",
+    "experience_years": 3,
+    "education": "Master",
+    "university": "UC Berkeley",
+    "certifications": [],
+    "bio": "Experienced DevOps Engineer with 3 years in E-commerce. Specialized in GitLab CI, Puppet, CloudFormation. ",
+    "industries": [
+      "E-commerce"
+    ],
+    "preferred_industries": [
+      "E-commerce",
+      "Biotech"
+    ],
+    "location": {
+      "city": "Seattle",
+      "country": "USA",
+      "lat": 47.6062,
+      "lon": -122.3321
+    },
+    "open_to_work": false,
+    "remote_preference": "on-site",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "engagement_score": 0.9145254938872382,
+    "profile_completeness": 0.7792409890511113,
+    "connections": 1391,
+    "recommendations_received": 15
+  },
+  {
+    "member_id": "M0098",
+    "name": "Professional 99",
+    "current_title": "Principal Engineer",
+    "past_titles": [
+      "Principal Engineer",
+      "Senior Data Scientist",
+      "Technical Lead"
+    ],
+    "skills": [
+      "Leadership",
+      "Vue.js",
+      "Scrum",
+      "TypeScript",
+      "Python",
+      "Node.js",
+      "React",
+      "Agile",
+      "NoSQL",
+      "JavaScript",
+      "SQL",
+      "Django",
+      "Java",
+      "Project Management",
+      "Angular"
+    ],
+    "seniority": "Principal",
+    "experience_years": 19,
+    "education": "Master",
+    "university": "UC Berkeley",
+    "certifications": [
+      "Azure Administrator",
+      "Scrum Master"
+    ],
+    "bio": "Experienced Principal Engineer with 19 years in Telecommunications, Fintech. Specialized in Leadership, Vue.js, Scrum. Certified in Azure Administrator.",
+    "industries": [
+      "Telecommunications",
+      "Fintech",
+      "Manufacturing"
+    ],
+    "preferred_industries": [
+      "Healthcare",
+      "E-commerce",
+      "Manufacturing"
+    ],
+    "location": {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0853,
+      "lon": 34.7818
+    },
+    "open_to_work": false,
+    "remote_preference": "hybrid",
+    "salary_min": 200000,
+    "salary_max": 280000,
+    "engagement_score": 0.9394029637931183,
+    "profile_completeness": 0.8221511082521337,
+    "connections": 1042,
+    "recommendations_received": 16
+  },
+  {
+    "member_id": "M0099",
+    "name": "Professional 100",
+    "current_title": "Lead QA Engineer",
+    "past_titles": [
+      "Data Analyst",
+      "DevOps Engineer"
+    ],
+    "skills": [
+      "TypeScript",
+      "Communication",
+      "Leadership",
+      "Python",
+      "Agile",
+      "Scrum",
+      "Node.js",
+      "SQL",
+      "JavaScript",
+      "Vue.js",
+      "Java",
+      "Angular",
+      "React",
+      "NoSQL"
+    ],
+    "seniority": "Senior",
+    "experience_years": 5,
+    "education": "Master",
+    "university": "University of Washington",
+    "certifications": [],
+    "bio": "Experienced Lead QA Engineer with 5 years in E-commerce, Cybersecurity. Specialized in TypeScript, Communication, Leadership. ",
+    "industries": [
+      "E-commerce",
+      "Cybersecurity"
+    ],
+    "preferred_industries": [
+      "Cloud Computing",
+      "Telecommunications",
+      "Manufacturing"
+    ],
+    "location": {
+      "city": "Boston",
+      "country": "USA",
+      "lat": 42.3601,
+      "lon": -71.0589
+    },
+    "open_to_work": true,
+    "remote_preference": "any",
+    "salary_min": 130000,
+    "salary_max": 180000,
+    "engagement_score": 0.7108161738956987,
+    "profile_completeness": 0.8049279704933964,
+    "connections": 384,
+    "recommendations_received": 8
+  }
+]
